@@ -32,6 +32,8 @@
     var body = new URLSearchParams(fields), a = attrFields();
     for (var k in a) body.set(k, a[k]);
     try { fetch(endpoint, { method: 'POST', mode: 'no-cors', body: body }); } catch (x) {}
+    /* anyways. CRM: every sign-up also goes to the CRM when its tracker (CRM_URL in builder/build.py) is on the page */
+    try { if (window.anywaysCrm) window.anywaysCrm.lead(Object.assign({}, fields, { form: fields.biz === 'Funnel check' ? 'Funnel check' : 'Audit form' })); } catch (x) {}
   };
 
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;

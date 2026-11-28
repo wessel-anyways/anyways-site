@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy policy · anyways.</title>
-  <meta name="description" content="How anyways. collects, uses and protects your personal information under POPIA, including the audit form, anonymous visit stats and cookies.">
+  <meta name="description" content="How anyways. collects, uses and protects your personal information under POPIA, including the audit form, visit stats and cookies.">
   <link rel="canonical" href="https://anyways.co.za/privacy">
   <meta name="robots" content="index, follow">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -23,7 +23,7 @@
 </div></nav>
 
 <main class="doc">
-  <div class="mono">Legal · Last updated 10 November 2026</div>
+  <div class="mono">Legal · Last updated 28 November 2026</div>
   <h1>Privacy policy<span class="dot">.</span></h1>
   <p class="lede">Short version: we only collect what we need to answer you, we don't sell it, we don't use tracking cookies, and you can ask us to delete your details at any time.</p>
 
@@ -38,14 +38,15 @@
     <tr><td><strong>After you ask</strong></td><td>Your name and email address.</td><td>We send a reply straight away, then up to four short follow-up emails over the next two weeks. They stop as soon as you book a call or reply, and you can reply "stop" at any time.</td></tr>
     <tr><td><strong>You email us</strong></td><td>Your email address and whatever you write to us.</td><td>To answer you.</td></tr>
     <tr><td><strong>You book a call</strong></td><td>What you enter in the booking calendar, such as your name, email and chosen time. This is collected by Cal.com (see below).</td><td>To hold the call.</td></tr>
-    <tr><td><strong>You visit the site</strong></td><td>Anonymous visit stats: the page you viewed, the website that sent you (its domain only), your device type (mobile, tablet or desktop) and a random ID that lives only for as long as your browser tab is open.</td><td>To see how many people visit, where they come from and whether the site is working. We don't store your IP address, and these stats can't tell us who you are.</td></tr>
+    <tr><td><strong>You visit the site</strong></td><td>Visit stats: the pages you viewed, which parts of a page you scrolled to, which buttons you clicked, the website or ad campaign that sent you (domain and campaign name only), your device type (mobile, tablet or desktop) and a random ID kept in your browser. We never record what you type, your IP address, or email addresses and phone numbers you click.</td><td>To see how many people visit, where they come from and which parts of the site work. On their own these stats can't tell us who you are. If you later send us the audit form or funnel check, we link your earlier visits on this browser to your request, so we can see which pages you read before you got in touch.</td></tr>
   </table></div>
-  <p>We rely on your consent when you send us the form or book a call, and on our legitimate interest in running and improving the website for the anonymous visit stats.</p>
+  <p>We rely on your consent when you send us the form or book a call, and on our legitimate interest in running and improving the website for the visit stats.</p>
 
   <h2>Who handles it for us</h2>
   <p>We don't sell or rent your information. We use a few service providers to run the site and our business, and they only process it on our behalf:</p>
   <ul>
-    <li><strong>Google</strong> (Google Sheets, Apps Script and Gmail) stores audit requests and visit stats, sends us an email when a request comes in, and sends your reply and follow-up emails.</li>
+    <li><strong>Google</strong> (Google Sheets, Apps Script and Gmail) stores audit requests, sends us an email when a request comes in, and sends your reply and follow-up emails.</li>
+    <li><strong>Vercel</strong> and <strong>Supabase</strong> run our own customer system, which stores audit requests, the visit stats above and our emails with you.</li>
     <li><strong>GitHub Pages</strong> hosts the website, and <strong>Cloudflare</strong> delivers and protects it. Like any web server, they see your IP address and browser details in their logs, to serve the page and block attacks.</li>
     <li><strong>Cal.com</strong> runs the booking calendar on our site, and tells us when you book so the follow-up emails stop. It handles what you enter there under its own <a href="https://cal.com/privacy" rel="noopener">privacy policy</a>.</li>
   </ul>
@@ -54,7 +55,8 @@
   <h2 id="cookies">Cookies and similar tech</h2>
   <p><strong>We don't set any cookies</strong>, and we don't use advertising or tracking pixels on this site.</p>
   <ul>
-    <li>The anonymous visit stats use a random ID kept in your browser's session storage, which is cleared when you close the tab.</li>
+    <li>The visit stats use a random ID kept in your browser's local storage, so a return visit on the same browser counts as the same visitor. Clearing your browser's site data removes it.</li>
+    <li>If your browser sends a Global Privacy Control or Do Not Track signal, we don't count your visits at all.</li>
     <li>If you open the site with <a href="/?notrack=1">?notrack=1</a> at the end of the address, your browser remembers (in local storage) not to count your visits. <a href="/?notrack=0">?notrack=0</a> undoes it.</li>
     <li>The Cal.com booking calendar on our home page may set its own cookies when it loads. You can block third-party cookies in your browser settings, or email us to book instead.</li>
   </ul>
@@ -62,7 +64,7 @@
   <h2>How long we keep it</h2>
   <ul>
     <li>Audit requests and emails: only as long as we need them to talk to you and, if you become a client, to work with you. You can ask us to delete them at any time.</li>
-    <li>Anonymous visit stats: raw visits are deleted after 120 days. We keep daily totals, which contain no personal information.</li>
+    <li>Visit stats: visits that never led to a request are deleted after 120 days. Visits linked to your request are kept with it, for as long as we keep the request.</li>
   </ul>
 
   <h2>How we protect it</h2>
