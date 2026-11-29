@@ -34,7 +34,7 @@ Key facts:
 
 ## Work
 - [The Collective Club](https://anyways.co.za/work/the-collective-club) (Pilates club · Cape Town): New site live in under a week. Shoots, ads and emails right behind it.
-- [Praia Eyewear](https://anyways.co.za/work/praia-eyewear) (Sunglasses · Shopify): A full Black Friday campaign: ads, email, Google and Meta, ready before the drop.
+- [Praia Eyewear](https://anyways.co.za/work/praia-eyewear) (Sunglasses · Shopify): An offer that still made money on every order, and a two-week sale run across ads, email and Google.
 
 ## More
 - [All services](https://anyways.co.za/services)
@@ -73,7 +73,7 @@ Pivot. A plan ranked by impact, live within the same week.
 Fix. Weekly tests and weekly reports until the number moves.
 Work
 The Collective Club Pilates club · Cape Town. New site live in under a week. Shoots, ads and emails right behind it.
-Praia Eyewear Sunglasses · Shopify. A full Black Friday campaign: ads, email, Google and Meta, ready before the drop.
+Praia Eyewear Sunglasses · Shopify. An offer that still made money on every order, and a two-week sale run across ads, email and Google.
 Get your free audit .
 Tell us the bad part in a 30-second form. Within 24 hours you get a straight answer on what's broken and a first plan to fix it. No pitch deck, no card.
 Get your free audit → Book a free 30-minute call
@@ -541,20 +541,51 @@ Or email wessel@anyways.co.za .
 anyways. / Work / Praia Eyewear
 Sunglasses · Shopify
 Praia Eyewear .
-Black Friday in three weeks… anyways . A full Black Friday campaign: ads, email, Google and Meta, ready before the drop.
+Black Friday in under three weeks… anyways . An offer that still made money on every order, and a two-week sale run across ads, email and Google.
 Live at praia-eyewear.com .
-What we did
+15 days from sign-up ads to Cyber Monday
+8 ad designs each in feed, square and story sizes
+4 emails to about 21,000 subscribers
+~40% under the target cost per sale on Meta before the sale
+The brief
+Praia is a South African sunglasses brand, a year into selling on Shopify. In mid-November the owner had Black Friday less than three weeks away, a big email list, and one question: how deep can we discount and still make money?
+How we built the offer
+We didn't start with a percentage. We started with Praia's real costs per pair: stock, shipping, packaging, payment fees and VAT. That told us what every order makes at full price, at 20% off and at 30% off, and so the highest cost per sale the ads could reach before an order stopped making money.
+20% off most styles, 30% off a few. We picked the 30% styles from the stock report: lots in stock, slow to sell. The best-sellers stayed at 20%, because they sell without a deep cut.
+A free tote with the first 50 orders. A reason to buy early, without cutting the price further.
+No stacking. The welcome and abandoned-cart codes were switched off for the week, so nobody got 20% plus 10%.
+Clear spend rules. Scale Meta while the cost per sale is under target, hold in the middle band, pull back above the ceiling. The owner sees every decision in cost per sale and profit, not ROAS.
+The timeline
+Mon 16 Nov Sign-up ads open the early-access list. Every sign-up goes straight into Mailchimp.
+Mon 23 Nov Early access: the sale opens to email subscribers only, two days before everyone else.
+Wed 25 Nov Payday. The sale opens to everyone, with the last free totes.
+Fri 27 Nov Black Friday. Three styles go to 40% off for one day, with an email in the morning and a last call at 7pm.
+Mon 30 Nov Cyber Monday. Same discounts, no extra gift, and the sale ends at midnight.
+What we made
+Ads
+Eight designs, each in feed, square and story sizes. We went through all 1,337 lifestyle photos in Praia's shared drive and picked 22, so the ads look like Praia and not like a template.
+Early access poster
+Up to 30% + free tote
+Starts early: night flash
+Free tote, first 50 orders
+Black Friday: up to 40%
+Ends tonight reminder
+Email
+Four designed emails, one for each step of the sale. Product grids sit three across on a phone, with the sale price and the old price on every frame. Tap one to see the full email.
+Early access
+Payday
+Black Friday: 40% off
+Last call: 5 hours left
+Google and reels
+On Google we cut the search keywords that cost too much per click and built the Black Friday search and Performance Max campaigns around what people in South Africa actually search for, from Google Trends. Creator try-on clips were cut into reels for Meta, styled on what's working in the feed right now.
+Results so far
+Before the sale started, Meta ads were bringing in sales at about 40% under the target cost per sale, which left room to raise the budget for Black Friday week. Final Black Friday numbers come in after Cyber Monday, and we'll add them here.
+In short
 Black Friday plan. Offer, dates and channels, worked out from the unit costs so every sale still makes money.
-Launch statics. Six Black Friday ads, each in feed, square and story sizes. More on this →
-Early-access email. A designed email that lets subscribers in before everyone else. More on this →
-Google + Meta. A Black Friday search campaign, plus Meta ads measured on cost per sale. More on this →
-UGC reels. Creator clips cut into reels, styled on what's working in the feed right now. More on this →
-The work
-Black Friday ad: starts early
-Black Friday ad: early access
-Black Friday ad: up to 30% off
-Black Friday ad: free tote
-Early-access email
+Launch ads. Eight Black Friday designs, each in feed, square and story sizes. More on this →
+Emails. Early access, payday, Black Friday and a last call, to about 21,000 subscribers. More on this →
+Google + Meta. Black Friday search and Performance Max, plus Meta ads run on cost per sale. More on this →
+UGC reels. Creator try-on clips cut into reels for Meta. More on this →
 Next case: The Collective Club .
 Get your free audit .
 Tell us the bad part in a 30-second form. Within 24 hours you get a straight answer on what's broken and a first plan to fix it. No pitch deck, no card.
