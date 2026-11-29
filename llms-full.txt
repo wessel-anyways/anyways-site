@@ -1,33 +1,36 @@
 # anyways.
 
-> anyways. is a South African performance marketing agency for DTC (direct-to-consumer) and lead-gen brands. We find what's broken in your marketing, tell you straight, and fix it, week after week. Every engagement starts with a free audit delivered within 24 hours. Founded and run by Wessel Breunissen.
+> anyways. is a digital marketing and AI agency in Cape Town, South Africa, for owner-led DTC (direct-to-consumer) and lead-gen brands worldwide. We find what's broken in your marketing, tell you straight, and fix it, week after week. Every engagement starts with a free audit delivered within 24 hours. Founded and run by Wessel Breunissen.
 
 Key facts:
 - Name: anyways. (always lowercase, always with the period)
-- Type: performance marketing agency
-- Country: South Africa (serves clients across South Africa)
+- Type: digital marketing and AI agency (performance marketing, SEO/AEO/GEO, websites, AI agents)
+- Based in: Cape Town, South Africa; works with brands worldwide
 - Website: https://anyways.co.za/
 - Email: wessel@anyways.co.za
-- Free audit: 30-second form at https://anyways.co.za/#start, answer within 24 hours, no card, no obligation
+- Free audit: 30-second form at https://anyways.co.za/#audit, answer within 24 hours, no card, no obligation
 - Free 30-minute video call: https://cal.com/wessel-gf9gk1/30min
+- Glossary: SEO = search engine optimisation (ranking in Google results and Maps); AEO = answer engine optimisation (being the direct answer in Google AI Overviews, snippets and voice assistants); GEO = generative engine optimisation (being named in ChatGPT, Perplexity, Gemini and Claude answers)
 - Channels: Google Search, Performance Max, Shopping, YouTube, Meta (Facebook, Instagram), TikTok, Klaviyo email and SMS, Shopify, WordPress
 - Method: Say it (24-hour audit) → Pivot (plan ranked by impact, live the same week) → Fix (weekly tests and weekly reports until the number moves)
 
-## Prices (ZAR)
-- Website creation: R15,000 once-off, live in 5 working days
-- Social media marketing management (includes Meta ads management): R7,500 per month, ad spend paid by the client
-- Content production: half day R4,500 (5 edited videos, 15 edited photos); full day R9,000 (10 edited videos, 30 edited photos)
-- Google Ads, Meta, Shopify and email growth work: priced per plan, before work starts
+## Prices (USD, checkout billed in ZAR)
+- Website creation: $850 once-off, live in 5 working days
+- Social media marketing (includes Meta ads management): $400 per month, ad spend paid by the client
+- Content production: half day $250 (5 edited videos, 15 edited photos); full day $500 (10 edited videos, 30 edited photos)
+- Google Ads, Meta, SEO/AEO/GEO, Shopify, email and AI agent work: priced per plan, before work starts
 
 ## Services
 - [Google Ads](https://anyways.co.za/google-ads): anyways. runs Google Search, Performance Max, Shopping and YouTube campaigns for South African DTC and lead-gen brands. Every account starts with a 24-hour audit that says what's broken, then we fix it and report on the number that matters every week.
+- [SEO, AEO and GEO](https://anyways.co.za/seo): People now find businesses in three places: Google's results, the AI answer at the top of Google, and chat assistants like ChatGPT. SEO gets you into the first, AEO into the second and GEO into the third. anyways. does all three together, because they're built on the same thing: clear, true pages about what you do.
 - [Meta ads](https://anyways.co.za/meta-ads): anyways. runs Facebook and Instagram ads, plus TikTok, for South African brands that need sales, leads or bookings. We build campaigns around an offer that converts, test new creative angles every week and measure everything on cost per result.
-- [Social media management](https://anyways.co.za/social-media-management): Social media marketing management from anyways. costs R7,500 a month. We plan your content, write the posts, captions and hooks, and set up, run and optimise your Meta ads, with a monthly report on what actually moved.
-- [Website design](https://anyways.co.za/website-design): anyways. builds websites for South African businesses for R15,000 once-off. Custom design, built mobile-first, with your bookings, shop or enquiry form connected, SEO basics and tracking set up, live in 5 working days.
-- [Content production](https://anyways.co.za/content-production): anyways. films and photographs your business for ads and social. A half day is R4,500 for 5 edited videos and 15 edited photos. A full day is R9,000 for 10 edited videos and 30 edited photos. Shot list and hooks are planned with you before the shoot.
+- [Social media marketing](https://anyways.co.za/social-media-marketing): Social media marketing from anyways. costs $400 a month. It is marketing, not just management: every post has a job, and the ones that work get ad budget behind them. We plan your content, write the posts, captions and hooks, and set up, run and optimise your Meta ads, with a monthly report on what actually moved.
+- [Website design](https://anyways.co.za/website-design): anyways. builds websites for $850 once-off. Custom design, built mobile-first, with your bookings, shop or enquiry form connected, SEO basics and tracking set up, live in 5 working days.
+- [Content production](https://anyways.co.za/content-production): anyways. films and photographs your business for ads and social. A half day is $250 for 5 edited videos and 15 edited photos. A full day is $500 for 10 edited videos and 30 edited photos. Shot list and hooks are planned with you before the shoot.
 - [Shopify stores](https://anyways.co.za/shopify): anyways. builds Shopify stores for South African DTC brands and fixes the ones that don't convert. Store builds, CRO, product feeds, tracking and the Klaviyo email that brings buyers back, from one team.
 - [AI creative studio](https://anyways.co.za/ai-creative): Ads wear out. anyways. runs an AI creative studio that makes new statics, UGC-style ads and short-form video every week, briefed from the numbers, so your Meta, TikTok and Google campaigns always have fresh angles to test.
 - [Email & SMS](https://anyways.co.za/email-marketing): anyways. sets up and runs Klaviyo email and SMS for South African brands: the automated flows that make money in the background, and campaigns for launches and sales like Black Friday.
+- [AI agents and automation](https://anyways.co.za/ai-agents): An AI agent is an assistant that does tasks for you, not just answers questions. anyways. sets up AI agents around your marketing so reporting, follow-up and checks happen on time, and builds a strategy brain your team can ask about your brand, offers and playbook.
 
 ## Work
 - [The Collective Club](https://anyways.co.za/work/the-collective-club) (Pilates club · Cape Town): New site live in under a week. Shoots, ads and emails right behind it.
@@ -46,22 +49,24 @@ Key facts:
 anyways. / Services
 Everything that moves the number .
 Had a bad month? anyways . We find what's broken in your marketing, tell you straight, and fix it, week after week.
-anyways. is a South African performance marketing agency for DTC and lead-gen brands. One team across Google Ads, Meta ads, creative, websites, Shopify and email. Each service starts with an honest 24-hour audit and is measured on the result: sales, leads or bookings.
+anyways. is a South African performance marketing agency for DTC and lead-gen brands. One team across Google Ads, SEO, AEO and GEO, Meta ads, social media marketing, creative, websites, Shopify, email and AI agents. Each service starts with an honest 24-hour audit and is measured on the result: sales, leads or bookings.
 Google Ads We find the wasted spend, fix the tracking and rebuild around searches that buy.
+SEO, AEO and GEO Pages that rank, answers AI can quote, and a brand AI assistants name.
 Meta ads Offers that convert, fresh angles every week, and tracking Meta can learn from.
-Social media management We run your social and your ads, so you can run the business.
+Social media marketing We run your social and your ads, so you can run the business.
 Website design A fast site that looks the part and turns visitors into bookings, leads or sales.
 Content production A shoot day at your business, planned around hooks that stop the scroll.
 Shopify stores A Shopify store built to convert, with the ads and email to fill it.
 AI creative studio New statics, UGC-style ads and short-form video every week, briefed from what's selling.
 Email & SMS Klaviyo flows and campaigns that turn first-time buyers into regulars.
+AI agents and automation AI agents set up around your business, so the busywork happens on its own.
 Packages
 Package Price What you get
-Website creation R15,000 once-off Custom mobile-first site, bookings/shop/enquiry form, SEO basics and tracking, live in 5 working days
-Social media management R7,500 / month Content plan, posts, captions and hooks, Meta ads run and optimised, monthly report (ad spend paid by you)
-Content, half day R4,500 5 edited videos and 15 edited photos
-Content, full day R9,000 10 edited videos and 30 edited photos
-Bigger growth work (Google Ads, Meta, Shopify, email) gets a clear price with your plan, before anything starts.
+Website creation $850 once-off Custom mobile-first site, bookings/shop/enquiry form, SEO basics and tracking, live in 5 working days
+Social media marketing $400 / month Content plan, posts, captions and hooks, Meta ads run and optimised, monthly report (ad spend paid by you)
+Content, half day $250 5 edited videos and 15 edited photos
+Content, full day $500 10 edited videos and 30 edited photos
+Prices in US dollars; checkout is billed in rand (ZAR). Bigger growth work (Google Ads, Meta, SEO, Shopify, email, AI agents) gets a clear price with your plan, before anything starts.
 How we work: Say it. Pivot. Fix.
 Say it. A 24-hour audit. We find what's broken and tell you straight.
 Pivot. A plan ranked by impact, live within the same week.
@@ -112,13 +117,65 @@ Tell us the bad part in a 30-second form. Within 24 hours you get a straight ans
 Get your free audit → Book a free 30-minute call
 Or email wessel@anyways.co.za .
 More from anyways.
+SEO, AEO and GEO Pages that rank, answers AI can quote, and a brand AI assistants name.
 Meta ads Offers that convert, fresh angles every week, and tracking Meta can learn from.
-Social media management We run your social and your ads, so you can run the business.
+Social media marketing We run your social and your ads, so you can run the business.
 Website design A fast site that looks the part and turns visitors into bookings, leads or sales.
 Content production A shoot day at your business, planned around hooks that stop the scroll.
 Shopify stores A Shopify store built to convert, with the ads and email to fill it.
 AI creative studio New statics, UGC-style ads and short-form video every week, briefed from what's selling.
 Email & SMS Klaviyo flows and campaigns that turn first-time buyers into regulars.
+AI agents and automation AI agents set up around your business, so the busywork happens on its own.
+
+# https://anyways.co.za/seo
+
+anyways. / Services / SEO, AEO and GEO
+SEO, AEO and GEO: get found on Google and in AI answers .
+Competitors show up on Google and in ChatGPT. You don't… anyways . Pages that rank, answers AI can quote, and a brand AI assistants name.
+People now find businesses in three places: Google's results, the AI answer at the top of Google, and chat assistants like ChatGPT. SEO gets you into the first, AEO into the second and GEO into the third. anyways. does all three together, because they're built on the same thing: clear, true pages about what you do.
+Get your free audit →
+What is SEO?
+SEO (search engine optimisation) is the work that makes your website show up in Google's normal results and on Google Maps when someone searches for what you sell. Unlike ads, you don't pay per click. It comes down to three things: Google can read your site (speed, structure, no technical errors), you have a page that answers each search properly, and other sites and reviews vouch for you.
+What is AEO?
+AEO (answer engine optimisation) is making your content the answer that gets shown, not just a link in a list. Think Google's AI Overviews, featured snippets, "People also ask" boxes and voice assistants like Siri and Google Assistant. These pull a short, direct answer from a page they trust. AEO means writing clear questions and plain answers on your pages, with structured data (schema) that tells search engines exactly what each part is.
+What is GEO?
+GEO (generative engine optimisation) is getting your brand named, described correctly and linked when people ask AI assistants like ChatGPT, Perplexity, Gemini, Claude or Copilot who to use. These tools write their answer from sources they can read and trust, so GEO means letting their crawlers in, publishing facts they can quote (prices, services, where you work), an llms.txt file, and the same facts about you on review sites, listings and profiles.
+How they fit together
+Where you show up What it takes
+SEO Google results and Maps A fast, readable site, one page per service, reviews and links
+AEO AI Overviews, snippets, voice answers Direct answers to real questions, FAQ and schema markup
+GEO ChatGPT, Perplexity, Gemini, Claude Quotable facts, AI crawlers allowed, llms.txt, a consistent brand across the web
+What we do
+An audit of all three: what Google can read, where you rank, and what ChatGPT and Google's AI say about you today.
+Technical fixes: speed, titles, descriptions, sitemaps, robots.txt and structured data.
+A page per service and place that answers the questions buyers actually ask.
+Google Business Profile set up and kept up to date, plus a simple way to ask for reviews.
+GEO basics: llms.txt, AI crawlers allowed, and your facts kept the same everywhere you're listed.
+Re-checks of rankings and AI answers, so you can see what changed.
+No one can promise a ranking or an AI mention, and we won't. What we promise is the work, done properly, and straight reporting on what moved. Want results while search builds up? Pair it with Google Ads .
+Questions
+What's the difference between SEO, AEO and GEO?
+SEO gets your site ranking in Google's results. AEO gets your content used as the direct answer in AI Overviews, snippets and voice search. GEO gets your brand named in answers from AI assistants like ChatGPT and Perplexity.
+Do I still need SEO if people use ChatGPT?
+Yes. AI assistants and Google's AI Overviews lean on pages that search engines can already read and trust, so good SEO is the base for AEO and GEO.
+How long does SEO take?
+Technical fixes can be picked up within weeks. Ranking for competitive searches usually takes months. AI answers change as the sources they read change, so we re-check them regularly.
+Can you guarantee a first-page ranking or an AI mention?
+No, and be careful of anyone who does. We do the work that makes it likely and report honestly on what moved.
+Get your free audit .
+Tell us the bad part in a 30-second form. Within 24 hours you get a straight answer on what's broken and a first plan to fix it. No pitch deck, no card.
+Get your free audit → Book a free 30-minute call
+Or email wessel@anyways.co.za .
+More from anyways.
+Google Ads We find the wasted spend, fix the tracking and rebuild around searches that buy.
+Meta ads Offers that convert, fresh angles every week, and tracking Meta can learn from.
+Social media marketing We run your social and your ads, so you can run the business.
+Website design A fast site that looks the part and turns visitors into bookings, leads or sales.
+Content production A shoot day at your business, planned around hooks that stop the scroll.
+Shopify stores A Shopify store built to convert, with the ads and email to fill it.
+AI creative studio New statics, UGC-style ads and short-form video every week, briefed from what's selling.
+Email & SMS Klaviyo flows and campaigns that turn first-time buyers into regulars.
+AI agents and automation AI agents set up around your business, so the busywork happens on its own.
 
 # https://anyways.co.za/meta-ads
 
@@ -144,14 +201,14 @@ Pivot. A plan ranked by impact, live the same week.
 Fix. New angles tested every week and a weekly report on cost per sale, lead or booking.
 Recent Meta work
 For The Collective Club we shot the club, made the ads and rebuilt Meta with purchases sent server-side from the payment. For Praia Eyewear we made six Black Friday statics in every size plus UGC reels, measured on cost per sale.
-Want us to run your social as well as the ads? See social media management , from R7,500 a month.
+Want us to run your social as well as the ads? See social media marketing , from $400 a month.
 Questions
 Do you run Facebook and Instagram ads together?
 Yes. Facebook and Instagram are both Meta, so they run from the same campaigns. We add TikTok when it suits your audience.
 Who makes the ads?
 We do. New statics, UGC-style ads and short-form video every week from our AI creative studio, plus footage from shoot days at your business.
 What does Meta ads management cost?
-Social media marketing management, which includes running your Meta ads, starts at R7,500 a month. Ad spend is paid by you, straight to Meta. Bigger growth work gets a clear price with your plan.
+Social media marketing, which includes running your Meta ads, starts at $400 a month. Ad spend is paid by you, straight to Meta. Bigger growth work gets a clear price with your plan.
 Do you set up the Conversions API?
 Yes. Without it Meta misses a lot of your sales. We connect it server-side from your store or payment provider where possible.
 Get your free audit .
@@ -160,35 +217,37 @@ Get your free audit → Book a free 30-minute call
 Or email wessel@anyways.co.za .
 More from anyways.
 Google Ads We find the wasted spend, fix the tracking and rebuild around searches that buy.
-Social media management We run your social and your ads, so you can run the business.
+SEO, AEO and GEO Pages that rank, answers AI can quote, and a brand AI assistants name.
+Social media marketing We run your social and your ads, so you can run the business.
 Website design A fast site that looks the part and turns visitors into bookings, leads or sales.
 Content production A shoot day at your business, planned around hooks that stop the scroll.
 Shopify stores A Shopify store built to convert, with the ads and email to fill it.
 AI creative studio New statics, UGC-style ads and short-form video every week, briefed from what's selling.
 Email & SMS Klaviyo flows and campaigns that turn first-time buyers into regulars.
+AI agents and automation AI agents set up around your business, so the busywork happens on its own.
 
-# https://anyways.co.za/social-media-management
+# https://anyways.co.za/social-media-marketing
 
-anyways. / Services / Social media management
-Social media management that sells .
+anyways. / Services / Social media marketing
+Social media marketing that sells .
 Posting every day, nothing to show for it… anyways . We run your social and your ads, so you can run the business.
-Social media marketing management from anyways. costs R7,500 a month. We plan your content, write the posts, captions and hooks, and set up, run and optimise your Meta ads, with a monthly report on what actually moved.
+Social media marketing from anyways. costs $400 a month. It is marketing, not just management: every post has a job, and the ones that work get ad budget behind them. We plan your content, write the posts, captions and hooks, and set up, run and optimise your Meta ads, with a monthly report on what actually moved.
 Get your free audit →
-What's included for R7,500 a month
+What's included for $400 a month
 A monthly content plan and calendar
 Posts, captions and hooks written for you
 Meta ads (Facebook and Instagram) set up, run and optimised
 A monthly report on what moved (ad spend is paid by you)
-Start social for R7,500 →
+Start social for $400 →
 The usual bad part
 Content for the sake of content. Posting because you should, not because it brings anyone in.
 No hooks. Good businesses with posts nobody stops scrolling for.
 Organic and ads in separate worlds. The posts that work never get budget behind them.
 How we run it
-We plan each month around what sells for you, write hooks built to stop the scroll, and put ad budget behind the posts that are already working. Need footage? Add a content shoot day from R4,500. Need more than social? See Meta ads and Google Ads .
+We plan each month around what sells for you, write hooks built to stop the scroll, and put ad budget behind the posts that are already working. Need footage? Add a content shoot day from $250. Need more than social? See Meta ads and Google Ads .
 Questions
-How much does social media management cost in South Africa?
-Ours is R7,500 a month. That covers the content plan, posts, captions and hooks, Meta ads management and a monthly report. Ad spend is paid by you.
+How much does social media marketing cost?
+Ours is $400 a month. That covers the content plan, posts, captions and hooks, Meta ads management and a monthly report. Ad spend is paid by you.
 Which platforms do you manage?
 Instagram and Facebook as standard, with TikTok when your customers are there.
 Do I need to supply photos and videos?
@@ -199,38 +258,40 @@ Get your free audit → Book a free 30-minute call
 Or email wessel@anyways.co.za .
 More from anyways.
 Google Ads We find the wasted spend, fix the tracking and rebuild around searches that buy.
+SEO, AEO and GEO Pages that rank, answers AI can quote, and a brand AI assistants name.
 Meta ads Offers that convert, fresh angles every week, and tracking Meta can learn from.
 Website design A fast site that looks the part and turns visitors into bookings, leads or sales.
 Content production A shoot day at your business, planned around hooks that stop the scroll.
 Shopify stores A Shopify store built to convert, with the ads and email to fill it.
 AI creative studio New statics, UGC-style ads and short-form video every week, briefed from what's selling.
 Email & SMS Klaviyo flows and campaigns that turn first-time buyers into regulars.
+AI agents and automation AI agents set up around your business, so the busywork happens on its own.
 
 # https://anyways.co.za/website-design
 
 anyways. / Services / Website design
 Websites that turn visitors into customers .
 A pretty site that nobody books from… anyways . A fast site that looks the part and turns visitors into bookings, leads or sales.
-anyways. builds websites for South African businesses for R15,000 once-off. Custom design, built mobile-first, with your bookings, shop or enquiry form connected, SEO basics and tracking set up, live in 5 working days.
+anyways. builds websites for $850 once-off. Custom design, built mobile-first, with your bookings, shop or enquiry form connected, SEO basics and tracking set up, live in 5 working days.
 Get your free audit →
-What's included for R15,000
+What's included for $850
 Custom design, built mobile-first
 Bookings, shop or enquiry form connected
 SEO basics and tracking set up (Meta Pixel, GA4)
 Live in 5 working days
-Start your site for R15,000 →
+Start your site for $850 →
 The usual bad part
 Slow on phones, which is where most of your visitors are.
 No clear next step. People land, look around and leave without booking or buying.
 Invisible to Google and AI search. No titles, descriptions or structured data, so search engines can't tell what you do.
 No tracking, so ads can't learn and you can't tell what's working.
 Built for search, ads and AI answers
-Every site ships with page titles and descriptions, structured data, a sitemap and an llms.txt file so Google, ChatGPT and Perplexity can read what you do. Tracking goes in from day one, ready for Google Ads and Meta ads . Selling online? See Shopify stores .
+Every site ships with page titles and descriptions, structured data, a sitemap and an llms.txt file so Google, ChatGPT and Perplexity can read what you do (more in SEO, AEO and GEO ). Tracking goes in from day one, ready for Google Ads and Meta ads . Selling online? See Shopify stores .
 Recent website work
 The Collective Club , a new Pilates club in Cape Town, had a Bali brand and no Cape Town site. We built a new WordPress site with Glofox bookings, live in under a week, that the team edits themselves.
 Questions
-How much does a website cost in South Africa?
-Our website creation package is R15,000 once-off, including custom design, a connected booking, shop or enquiry form, SEO basics and tracking.
+How much does a website cost?
+Our website creation package is $850 once-off, including custom design, a connected booking, shop or enquiry form, SEO basics and tracking.
 How long does it take to build a website?
 5 working days from when we have your content and logins.
 Can I edit the website myself?
@@ -243,24 +304,26 @@ Get your free audit → Book a free 30-minute call
 Or email wessel@anyways.co.za .
 More from anyways.
 Google Ads We find the wasted spend, fix the tracking and rebuild around searches that buy.
+SEO, AEO and GEO Pages that rank, answers AI can quote, and a brand AI assistants name.
 Meta ads Offers that convert, fresh angles every week, and tracking Meta can learn from.
-Social media management We run your social and your ads, so you can run the business.
+Social media marketing We run your social and your ads, so you can run the business.
 Content production A shoot day at your business, planned around hooks that stop the scroll.
 Shopify stores A Shopify store built to convert, with the ads and email to fill it.
 AI creative studio New statics, UGC-style ads and short-form video every week, briefed from what's selling.
 Email & SMS Klaviyo flows and campaigns that turn first-time buyers into regulars.
+AI agents and automation AI agents set up around your business, so the busywork happens on its own.
 
 # https://anyways.co.za/content-production
 
 anyways. / Services / Content production
 Content shoot days for ads and social .
 Great business, nothing to post… anyways . A shoot day at your business, planned around hooks that stop the scroll.
-anyways. films and photographs your business for ads and social. A half day is R4,500 for 5 edited videos and 15 edited photos. A full day is R9,000 for 10 edited videos and 30 edited photos. Shot list and hooks are planned with you before the shoot.
+anyways. films and photographs your business for ads and social. A half day is $250 for 5 edited videos and 15 edited photos. A full day is $500 for 10 edited videos and 30 edited photos. Shot list and hooks are planned with you before the shoot.
 Get your free audit →
 Pick a shoot
 Shoot Price You get
-Half day R4,500 5 edited videos and 15 edited photos
-Full day R9,000 10 edited videos and 30 edited photos
+Half day $250 5 edited videos and 15 edited photos
+Full day $500 10 edited videos and 30 edited photos
 Book a half day → Book a full day →
 Planned around hooks, not just nice shots
 Before the shoot we plan the shot list and the hooks with you, so every clip has a job: stop the scroll, show the product, make the offer. Footage is edited and graded for Reels, TikTok, Stories and ads.
@@ -269,7 +332,7 @@ For The Collective Club we shot video and photo in the club, retouched and grade
 Need more volume between shoots? Our AI creative studio makes new statics and UGC-style ads every week.
 Questions
 How much does a content shoot cost?
-A half day is R4,500 for 5 edited videos and 15 edited photos. A full day is R9,000 for 10 edited videos and 30 edited photos.
+A half day is $250 for 5 edited videos and 15 edited photos. A full day is $500 for 10 edited videos and 30 edited photos.
 Do you plan the content?
 Yes. We plan the shot list and hooks with you before the shoot.
 Can the content be used for ads?
@@ -280,12 +343,14 @@ Get your free audit → Book a free 30-minute call
 Or email wessel@anyways.co.za .
 More from anyways.
 Google Ads We find the wasted spend, fix the tracking and rebuild around searches that buy.
+SEO, AEO and GEO Pages that rank, answers AI can quote, and a brand AI assistants name.
 Meta ads Offers that convert, fresh angles every week, and tracking Meta can learn from.
-Social media management We run your social and your ads, so you can run the business.
+Social media marketing We run your social and your ads, so you can run the business.
 Website design A fast site that looks the part and turns visitors into bookings, leads or sales.
 Shopify stores A Shopify store built to convert, with the ads and email to fill it.
 AI creative studio New statics, UGC-style ads and short-form video every week, briefed from what's selling.
 Email & SMS Klaviyo flows and campaigns that turn first-time buyers into regulars.
+AI agents and automation AI agents set up around your business, so the busywork happens on its own.
 
 # https://anyways.co.za/shopify
 
@@ -320,12 +385,14 @@ Get your free audit → Book a free 30-minute call
 Or email wessel@anyways.co.za .
 More from anyways.
 Google Ads We find the wasted spend, fix the tracking and rebuild around searches that buy.
+SEO, AEO and GEO Pages that rank, answers AI can quote, and a brand AI assistants name.
 Meta ads Offers that convert, fresh angles every week, and tracking Meta can learn from.
-Social media management We run your social and your ads, so you can run the business.
+Social media marketing We run your social and your ads, so you can run the business.
 Website design A fast site that looks the part and turns visitors into bookings, leads or sales.
 Content production A shoot day at your business, planned around hooks that stop the scroll.
 AI creative studio New statics, UGC-style ads and short-form video every week, briefed from what's selling.
 Email & SMS Klaviyo flows and campaigns that turn first-time buyers into regulars.
+AI agents and automation AI agents set up around your business, so the busywork happens on its own.
 
 # https://anyways.co.za/ai-creative
 
@@ -355,12 +422,14 @@ Get your free audit → Book a free 30-minute call
 Or email wessel@anyways.co.za .
 More from anyways.
 Google Ads We find the wasted spend, fix the tracking and rebuild around searches that buy.
+SEO, AEO and GEO Pages that rank, answers AI can quote, and a brand AI assistants name.
 Meta ads Offers that convert, fresh angles every week, and tracking Meta can learn from.
-Social media management We run your social and your ads, so you can run the business.
+Social media marketing We run your social and your ads, so you can run the business.
 Website design A fast site that looks the part and turns visitors into bookings, leads or sales.
 Content production A shoot day at your business, planned around hooks that stop the scroll.
 Shopify stores A Shopify store built to convert, with the ads and email to fill it.
 Email & SMS Klaviyo flows and campaigns that turn first-time buyers into regulars.
+AI agents and automation AI agents set up around your business, so the busywork happens on its own.
 
 # https://anyways.co.za/email-marketing
 
@@ -391,12 +460,55 @@ Get your free audit → Book a free 30-minute call
 Or email wessel@anyways.co.za .
 More from anyways.
 Google Ads We find the wasted spend, fix the tracking and rebuild around searches that buy.
+SEO, AEO and GEO Pages that rank, answers AI can quote, and a brand AI assistants name.
 Meta ads Offers that convert, fresh angles every week, and tracking Meta can learn from.
-Social media management We run your social and your ads, so you can run the business.
+Social media marketing We run your social and your ads, so you can run the business.
 Website design A fast site that looks the part and turns visitors into bookings, leads or sales.
 Content production A shoot day at your business, planned around hooks that stop the scroll.
 Shopify stores A Shopify store built to convert, with the ads and email to fill it.
 AI creative studio New statics, UGC-style ads and short-form video every week, briefed from what's selling.
+AI agents and automation AI agents set up around your business, so the busywork happens on its own.
+
+# https://anyways.co.za/ai-agents
+
+anyways. / Services / AI agents and automation
+AI agents that do the busywork .
+Hours lost to reports, follow-ups and checking dashboards… anyways . AI agents set up around your business, so the busywork happens on its own.
+An AI agent is an assistant that does tasks for you, not just answers questions. anyways. sets up AI agents around your marketing so reporting, follow-up and checks happen on time, and builds a strategy brain your team can ask about your brand, offers and playbook.
+Get your free audit →
+What is an AI agent?
+A chatbot answers questions. An AI agent does work: it reads your data, follows steps you've agreed, and hands you the result. For example, it can pull last week's ad numbers and write the report, flag an ad that's suddenly costing too much, or make sure every new lead gets a reply.
+What we set up
+Reporting agents that pull the numbers and write a plain weekly summary.
+Ad monitors that check your campaigns and flag what needs attention.
+Lead follow-up so new enquiries get a fast reply and don't go cold (see email, SMS and lead nurture ).
+Automations between the tools you already use, so data doesn't get typed in twice.
+A strategy brain for your team
+Your brand rules, offers, prices, past campaigns and playbook, all in one AI your team can ask. New staff get on-brand answers on day one, and nobody has to dig through old chats to find what worked.
+Recent AI work
+For The Collective Club , a Pilates club in Cape Town, we built a strategy brain and an ads monitor for the team, alongside the website, ads and email.
+Agents work best on clean data, so we usually start with tracking and reporting. Want new ads made with AI too? See the AI creative studio .
+Questions
+What is the difference between an AI agent and a chatbot?
+A chatbot answers questions. An AI agent does tasks: it reads your data, follows set steps and hands you a result, like a weekly report or a flagged ad.
+Will AI agents replace my team?
+No. They take the repetitive work off your team, so people spend their time on decisions, customers and creative.
+What does a strategy brain cost?
+It depends on how much there is to bring together. You get a clear price with your plan, before anything starts.
+Get your free audit .
+Tell us the bad part in a 30-second form. Within 24 hours you get a straight answer on what's broken and a first plan to fix it. No pitch deck, no card.
+Get your free audit → Book a free 30-minute call
+Or email wessel@anyways.co.za .
+More from anyways.
+Google Ads We find the wasted spend, fix the tracking and rebuild around searches that buy.
+SEO, AEO and GEO Pages that rank, answers AI can quote, and a brand AI assistants name.
+Meta ads Offers that convert, fresh angles every week, and tracking Meta can learn from.
+Social media marketing We run your social and your ads, so you can run the business.
+Website design A fast site that looks the part and turns visitors into bookings, leads or sales.
+Content production A shoot day at your business, planned around hooks that stop the scroll.
+Shopify stores A Shopify store built to convert, with the ads and email to fill it.
+AI creative studio New statics, UGC-style ads and short-form video every week, briefed from what's selling.
+Email & SMS Klaviyo flows and campaigns that turn first-time buyers into regulars.
 
 # https://anyways.co.za/work/the-collective-club
 
