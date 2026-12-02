@@ -97,7 +97,11 @@ h1,h2,h3,h4{margin:0;font-weight:700;letter-spacing:-0.035em;line-height:1.05;te
 .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:140px;background:linear-gradient(transparent,var(--dark));pointer-events:none}
 .hero .wrap{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center;gap:22px}
 .hero .where{color:var(--muted-on-dark)}
-.hero h1{font-size:clamp(30px,4.2vw,56px);letter-spacing:-.04em;max-width:900px;line-height:1.02}
+.hero h1{font-size:clamp(38px,6vw,84px);letter-spacing:-.045em;max-width:1000px;line-height:.98}
+.hero-answer{font-size:clamp(17px,1.45vw,19px);line-height:1.6;color:var(--muted-on-dark);max-width:760px;margin:0}
+.hero-answer b{color:var(--paper);font-weight:700}
+.hero-answer a{color:var(--text-on-dark);text-decoration:underline;text-decoration-color:rgba(250,250,249,.28);text-underline-offset:3px;transition:color .15s,text-decoration-color .15s}
+.hero-answer a:hover{color:var(--paper);text-decoration-color:var(--red)}
 .wordmark{position:relative;font-size:clamp(84px,17vw,280px);font-weight:700;letter-spacing:-.05em;line-height:1;padding:.04em .08em .22em;margin:-.06em 0 -.24em;white-space:nowrap;background:radial-gradient(circle clamp(160px,22vw,360px) at var(--tx,50%) var(--ty,50%),#ffe3c2 0%,#ff8a4a 16%,#E8322B 34%,#fafaf9 68%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:var(--paper);user-select:none}
 .wordmark .dot{-webkit-text-fill-color:var(--red)}
 .hero .sub{font-size:clamp(19px,1.7vw,22px);color:var(--text-on-dark);max-width:640px}
