@@ -1,5 +1,7 @@
 # anyways.
 
+Last updated: 2026-12-03
+
 > anyways. is a digital marketing and AI agency in Cape Town, South Africa, for owner-led DTC (direct-to-consumer) and lead-gen brands worldwide. We find what's broken in your marketing, tell you straight, and fix it, week after week. Every engagement starts with a free audit delivered within 24 hours. Founded and run by Wessel Breunissen.
 
 Key facts:
@@ -35,6 +37,12 @@ Key facts:
 ## Work
 - [The Collective Club](https://anyways.co.za/work/the-collective-club) (Pilates club · Cape Town): New site live in under a week. Shoots, ads and emails right behind it.
 - [Praia Eyewear](https://anyways.co.za/work/praia-eyewear) (Sunglasses · Shopify): An offer that still made money on every order, and a two-week sale run across ads, email and Google.
+
+## Guides
+- [How much does a website cost in South Africa](https://anyways.co.za/guides/website-cost-south-africa): A small business website in South Africa usually costs R7,500 to R20,000 once-off in 2026, according to ProCompare. A simple one-page site starts around R3,800, an online store sits around R13,000 to R25,000, and custom builds run R38,000 and up. Then budget monthly for hosting, your domain and maintenance.
+- [What Facebook ads really cost in South Africa](https://anyways.co.za/guides/facebook-ads-cost-south-africa): Facebook ads in South Africa cost whatever budget you set. Meta has no fixed price, and you can pause any time. What you pay per click, lead or sale comes from an auction. A sensible starting budget buys about 50 results a week per ad set, which is when Meta says delivery settles. Meta adds 15% VAT on top.
+- [How to get your business on ChatGPT and Google AI](https://anyways.co.za/guides/get-your-business-on-chatgpt): To get named by ChatGPT, Gemini and Google's AI Overviews, be easy to find and easy to trust. Claim your business in ChatGPT Business Hub if you're eligible, let AI crawlers read your site, answer real customer questions, complete your Google Business Profile, collect real reviews and get mentioned on the sites these answers cite.
+- [How much does SEO cost in South Africa, and is it worth it](https://anyways.co.za/guides/seo-cost-south-africa): SEO in South Africa usually costs R3,800 to R13,000 a month, according to ProCompare's 2026 price list, though published prices run from R500 to R45,000 a month. It's worth paying for when people already search for what you sell and you can wait four months to a year for results.
 
 ## More
 - [All services](https://anyways.co.za/services)

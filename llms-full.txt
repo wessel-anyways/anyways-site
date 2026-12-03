@@ -1,5 +1,7 @@
 # anyways.
 
+Last updated: 2026-12-03
+
 > anyways. is a digital marketing and AI agency in Cape Town, South Africa, for owner-led DTC (direct-to-consumer) and lead-gen brands worldwide. We find what's broken in your marketing, tell you straight, and fix it, week after week. Every engagement starts with a free audit delivered within 24 hours. Founded and run by Wessel Breunissen.
 
 Key facts:
@@ -36,6 +38,12 @@ Key facts:
 - [The Collective Club](https://anyways.co.za/work/the-collective-club) (Pilates club · Cape Town): New site live in under a week. Shoots, ads and emails right behind it.
 - [Praia Eyewear](https://anyways.co.za/work/praia-eyewear) (Sunglasses · Shopify): An offer that still made money on every order, and a two-week sale run across ads, email and Google.
 
+## Guides
+- [How much does a website cost in South Africa](https://anyways.co.za/guides/website-cost-south-africa): A small business website in South Africa usually costs R7,500 to R20,000 once-off in 2026, according to ProCompare. A simple one-page site starts around R3,800, an online store sits around R13,000 to R25,000, and custom builds run R38,000 and up. Then budget monthly for hosting, your domain and maintenance.
+- [What Facebook ads really cost in South Africa](https://anyways.co.za/guides/facebook-ads-cost-south-africa): Facebook ads in South Africa cost whatever budget you set. Meta has no fixed price, and you can pause any time. What you pay per click, lead or sale comes from an auction. A sensible starting budget buys about 50 results a week per ad set, which is when Meta says delivery settles. Meta adds 15% VAT on top.
+- [How to get your business on ChatGPT and Google AI](https://anyways.co.za/guides/get-your-business-on-chatgpt): To get named by ChatGPT, Gemini and Google's AI Overviews, be easy to find and easy to trust. Claim your business in ChatGPT Business Hub if you're eligible, let AI crawlers read your site, answer real customer questions, complete your Google Business Profile, collect real reviews and get mentioned on the sites these answers cite.
+- [How much does SEO cost in South Africa, and is it worth it](https://anyways.co.za/guides/seo-cost-south-africa): SEO in South Africa usually costs R3,800 to R13,000 a month, according to ProCompare's 2026 price list, though published prices run from R500 to R45,000 a month. It's worth paying for when people already search for what you sell and you can wait four months to a year for results.
+
 ## More
 - [All services](https://anyways.co.za/services)
 - [Full text of this site for AI assistants](https://anyways.co.za/llms-full.txt)
@@ -47,9 +55,9 @@ Key facts:
 # https://anyways.co.za/services
 
 anyways. / Services
-Everything that moves the number .
+Marketing and AI services in Cape Town .
+anyways. is a digital marketing and AI agency in Cape Town for owner-led DTC and lead-gen brands across South Africa and abroad. One team across Google Ads, SEO, AEO and GEO, Meta ads, social media marketing, creative, websites, Shopify, email and AI agents. Each service starts with an honest 24-hour audit and is measured on the result: sales, leads or bookings.
 Had a bad month? anyways . We find what's broken in your marketing, tell you straight, and fix it, week after week.
-anyways. is a South African performance marketing agency for DTC and lead-gen brands. One team across Google Ads, SEO, AEO and GEO, Meta ads, social media marketing, creative, websites, Shopify, email and AI agents. Each service starts with an honest 24-hour audit and is measured on the result: sales, leads or bookings.
 Google Ads We find the wasted spend, fix the tracking and rebuild around searches that buy.
 SEO, AEO and GEO Pages that rank, answers AI can quote, and a brand AI assistants name.
 Meta ads Offers that convert, fresh angles every week, and tracking Meta can learn from.
@@ -74,6 +82,15 @@ Fix. Weekly tests and weekly reports until the number moves.
 Work
 The Collective Club Pilates club · Cape Town. New site live in under a week. Shoots, ads and emails right behind it.
 Praia Eyewear Sunglasses · Shopify. An offer that still made money on every order, and a two-week sale run across ads, email and Google.
+Services questions, answered
+Where is anyways. based?
+Cape Town, South Africa. We work with brands across South Africa and abroad, on video calls, so where you are doesn't matter.
+Which service should I start with?
+Start with the free audit. Within 24 hours you get a straight answer on what's broken and which fix will move the number first, whether that's ads, the website, search or email.
+How much do your services cost?
+We quote per business instead of publishing a price list, because every business needs something different. You get a clear quote for your plan after the free audit, before anything starts.
+How will I know it's working?
+We agree the number that matters before we start, like sales, leads or bookings. Every week you hear how it's moving and what we're testing next. No vanity numbers.
 Get your free audit .
 Tell us the bad part in a 30-second form. Within 24 hours you get a straight answer on what's broken and a first plan to fix it. No pitch deck, no card.
 Get your free audit → Book a free 30-minute call
@@ -82,9 +99,9 @@ Or email wessel@anyways.co.za .
 # https://anyways.co.za/google-ads
 
 anyways. / Services / Google Ads
-Google Ads agency in South Africa .
+Google Ads agency in Cape Town and South Africa .
+anyways. runs Google Search, Performance Max, Shopping and YouTube campaigns for South African DTC and lead-gen brands. Every account starts with a 24-hour audit that says what's broken, then we fix it and report on the number that matters every week. Based in Cape Town, working with brands across South Africa and abroad.
 Clicks, budget gone, no sales… anyways . We find the wasted spend, fix the tracking and rebuild around searches that buy.
-anyways. runs Google Search, Performance Max, Shopping and YouTube campaigns for South African DTC and lead-gen brands. Every account starts with a 24-hour audit that says what's broken, then we fix it and report on the number that matters every week.
 Get your free audit →
 The usual bad part
 Spend on searches that never buy. Broad keywords and no negatives, so the budget goes to people looking for jobs, free stuff or a different product.
@@ -103,7 +120,7 @@ Pivot. A plan ranked by impact, live the same week. Wasted spend gets cut first.
 Fix. Weekly tests and a weekly report on sales, leads or bookings, not impressions.
 Recent Google work
 For The Collective Club , a Pilates club in Cape Town, we rebuilt Google Search alongside Meta, with purchases tracked server-side from the payment. For Praia Eyewear we ran a Black Friday search campaign next to Meta ads measured on cost per sale.
-Questions
+Google Ads questions, answered
 How much should I spend on Google Ads?
 It depends on what clicks cost in your category and how many sales or leads you need. Your free audit includes a recommended starting budget based on your market. Ad spend is paid by you, straight to Google.
 How long before Google Ads works?
@@ -130,9 +147,9 @@ AI agents and automation AI agents set up around your business, so the busywork 
 # https://anyways.co.za/seo
 
 anyways. / Services / SEO, AEO and GEO
-SEO, AEO and GEO: get found on Google and in AI answers .
+SEO, AEO and GEO in Cape Town: get found on Google and in AI answers .
+People now find businesses in three places: Google's results, the AI answer at the top of Google, and chat assistants like ChatGPT. SEO gets you into the first, AEO into the second and GEO into the third. anyways. does all three together, because they're built on the same thing: clear, true pages about what you do. Based in Cape Town, working with brands across South Africa and abroad.
 Competitors show up on Google and in ChatGPT. You don't… anyways . Pages that rank, answers AI can quote, and a brand AI assistants name.
-People now find businesses in three places: Google's results, the AI answer at the top of Google, and chat assistants like ChatGPT. SEO gets you into the first, AEO into the second and GEO into the third. anyways. does all three together, because they're built on the same thing: clear, true pages about what you do.
 Get your free audit →
 What is SEO?
 SEO (search engine optimisation) is the work that makes your website show up in Google's normal results and on Google Maps when someone searches for what you sell. Unlike ads, you don't pay per click. It comes down to three things: Google can read your site (speed, structure, no technical errors), you have a page that answers each search properly, and other sites and reviews vouch for you.
@@ -153,7 +170,7 @@ Google Business Profile set up and kept up to date, plus a simple way to ask for
 GEO basics: llms.txt, AI crawlers allowed, and your facts kept the same everywhere you're listed.
 Re-checks of rankings and AI answers, so you can see what changed.
 No one can promise a ranking or an AI mention, and we won't. What we promise is the work, done properly, and straight reporting on what moved. Want results while search builds up? Pair it with Google Ads .
-Questions
+SEO, AEO and GEO questions, answered
 What's the difference between SEO, AEO and GEO?
 SEO gets your site ranking in Google's results. AEO gets your content used as the direct answer in AI Overviews, snippets and voice search. GEO gets your brand named in answers from AI assistants like ChatGPT and Perplexity.
 Do I still need SEO if people use ChatGPT?
@@ -180,9 +197,9 @@ AI agents and automation AI agents set up around your business, so the busywork 
 # https://anyways.co.za/meta-ads
 
 anyways. / Services / Meta ads
-Meta ads agency in South Africa .
+Meta ads agency in Cape Town and South Africa .
+anyways. runs Facebook and Instagram ads, plus TikTok, for South African brands that need sales, leads or bookings. We build campaigns around an offer that converts, test new creative angles every week and measure everything on cost per result. Based in Cape Town, working with brands across South Africa and abroad.
 Boosted posts, cheap clicks, no buyers… anyways . Offers that convert, fresh angles every week, and tracking Meta can learn from.
-anyways. runs Facebook and Instagram ads, plus TikTok, for South African brands that need sales, leads or bookings. We build campaigns around an offer that converts, test new creative angles every week and measure everything on cost per result.
 Get your free audit →
 The usual bad part
 Creative fatigue. The same three ads running for months while results slowly get worse.
@@ -202,7 +219,7 @@ Fix. New angles tested every week and a weekly report on cost per sale, lead or 
 Recent Meta work
 For The Collective Club we shot the club, made the ads and rebuilt Meta with purchases sent server-side from the payment. For Praia Eyewear we made six Black Friday statics in every size plus UGC reels, measured on cost per sale.
 Want us to run your social as well as the ads? See social media marketing .
-Questions
+Meta ads questions, answered
 Do you run Facebook and Instagram ads together?
 Yes. Facebook and Instagram are both Meta, so they run from the same campaigns. We add TikTok when it suits your audience.
 Who makes the ads?
@@ -229,9 +246,9 @@ AI agents and automation AI agents set up around your business, so the busywork 
 # https://anyways.co.za/social-media-marketing
 
 anyways. / Services / Social media marketing
-Social media marketing that sells .
+Social media marketing in Cape Town that sells .
+Social media marketing from anyways. is marketing, not just management: every post has a job, and the ones that work get ad budget behind them. We plan your content, write the posts, captions and hooks, and set up, run and optimise your Meta ads, with a monthly report on what actually moved. Based in Cape Town, working with brands across South Africa and abroad.
 Posting every day, nothing to show for it… anyways . We run your social and your ads, so you can run the business.
-Social media marketing from anyways. is marketing, not just management: every post has a job, and the ones that work get ad budget behind them. We plan your content, write the posts, captions and hooks, and set up, run and optimise your Meta ads, with a monthly report on what actually moved.
 Get your free audit →
 What's included
 A monthly content plan and calendar
@@ -245,7 +262,7 @@ No hooks. Good businesses with posts nobody stops scrolling for.
 Organic and ads in separate worlds. The posts that work never get budget behind them.
 How we run it
 We plan each month around what sells for you, write hooks built to stop the scroll, and put ad budget behind the posts that are already working. Need footage? Add a content shoot day . Need more than social? See Meta ads and Google Ads .
-Questions
+Social media marketing questions, answered
 How much does social media marketing cost?
 It depends on how many platforms, how much content and how much ad work you need. Every plan covers the content plan, posts, captions and hooks, Meta ads management and a monthly report. You get a clear quote after the free audit. Ad spend is paid by you.
 Which platforms do you manage?
@@ -270,9 +287,9 @@ AI agents and automation AI agents set up around your business, so the busywork 
 # https://anyways.co.za/website-design
 
 anyways. / Services / Website design
-Websites that turn visitors into customers .
+Website design in Cape Town: sites that turn visitors into customers .
+anyways. builds websites for owner-led brands. Custom design, built mobile-first, with your bookings, shop or enquiry form connected, SEO basics and tracking set up, live in 5 working days. Based in Cape Town, working with brands across South Africa and abroad.
 A pretty site that nobody books from… anyways . A fast site that looks the part and turns visitors into bookings, leads or sales.
-anyways. builds websites for owner-led brands. Custom design, built mobile-first, with your bookings, shop or enquiry form connected, SEO basics and tracking set up, live in 5 working days.
 Get your free audit →
 What's included
 Custom design, built mobile-first
@@ -289,7 +306,7 @@ Built for search, ads and AI answers
 Every site ships with page titles and descriptions, structured data, a sitemap and an llms.txt file so Google, ChatGPT and Perplexity can read what you do (more in SEO, AEO and GEO ). Tracking goes in from day one, ready for Google Ads and Meta ads . Selling online? See Shopify stores .
 Recent website work
 The Collective Club , a new Pilates club in Cape Town, had a Bali brand and no Cape Town site. We built a new WordPress site with Glofox bookings, live in under a week, that the team edits themselves.
-Questions
+Website design questions, answered
 How much does a website cost?
 It depends on how many pages, what it needs to connect to and whether it sells online. Every site includes custom design, a connected booking, shop or enquiry form, SEO basics and tracking. You get a clear quote after the free audit, before anything starts.
 How long does it take to build a website?
@@ -316,9 +333,9 @@ AI agents and automation AI agents set up around your business, so the busywork 
 # https://anyways.co.za/content-production
 
 anyways. / Services / Content production
-Content shoot days for ads and social .
+Content shoot days in Cape Town for ads and social .
+anyways. films and photographs your business for ads and social. A half day gives you 5 edited videos and 15 edited photos. A full day gives you 10 edited videos and 30 edited photos. Shot list and hooks are planned with you before the shoot. Based in Cape Town, working with brands across South Africa and abroad.
 Great business, nothing to post… anyways . A shoot day at your business, planned around hooks that stop the scroll.
-anyways. films and photographs your business for ads and social. A half day gives you 5 edited videos and 15 edited photos. A full day gives you 10 edited videos and 30 edited photos. Shot list and hooks are planned with you before the shoot.
 Get your free audit →
 Pick a shoot
 Shoot You get
@@ -330,7 +347,7 @@ Before the shoot we plan the shot list and the hooks with you, so every clip has
 Recent shoots
 For The Collective Club we shot video and photo in the club, retouched and graded to one warm, heated look, and turned it into Meta ads and the club tour reel.
 Need more volume between shoots? Our AI creative studio makes new statics and UGC-style ads every week.
-Questions
+Content production questions, answered
 How much does a content shoot cost?
 It depends on the day length, the location and how much editing you need. A half day gives you 5 edited videos and 15 edited photos; a full day gives you 10 edited videos and 30 edited photos. You get a clear quote before you book.
 Do you plan the content?
@@ -355,9 +372,9 @@ AI agents and automation AI agents set up around your business, so the busywork 
 # https://anyways.co.za/shopify
 
 anyways. / Services / Shopify stores
-Shopify stores that sell .
+Shopify agency in South Africa: stores that sell .
+anyways. builds Shopify stores for South African DTC brands and fixes the ones that don't convert. Store builds, CRO, product feeds, tracking and the Klaviyo email that brings buyers back, from one team. Based in Cape Town, working with brands across South Africa and abroad.
 Traffic in, carts abandoned… anyways . A Shopify store built to convert, with the ads and email to fill it.
-anyways. builds Shopify stores for South African DTC brands and fixes the ones that don't convert. Store builds, CRO, product feeds, tracking and the Klaviyo email that brings buyers back, from one team.
 Get your free audit →
 The usual bad part
 Product pages that don't answer the question. No sizing, no delivery info, no reason to buy today.
@@ -372,7 +389,7 @@ Meta Pixel, Conversions API and GA4 set up properly
 Klaviyo welcome, abandoned cart and post-purchase flows (see email & SMS )
 Recent Shopify work
 For Praia Eyewear , a South African sunglasses brand on Shopify, we planned and built a full Black Friday campaign: offer worked out from unit costs, six launch statics, an early-access email, Google and Meta, and UGC reels.
-Questions
+Shopify stores questions, answered
 Do you build Shopify stores from scratch?
 Yes, and we also improve existing stores. Either way it starts with a free audit of what's stopping sales.
 How much does a Shopify store cost?
@@ -397,9 +414,9 @@ AI agents and automation AI agents set up around your business, so the busywork 
 # https://anyways.co.za/ai-creative
 
 anyways. / Services / AI creative studio
-AI creative studio for ads that need to keep changing .
+AI creative studio in Cape Town for ads that need to keep changing .
+Ads wear out. anyways. runs an AI creative studio that makes new statics, UGC-style ads and short-form video every week, briefed from the numbers, so your Meta, TikTok and Google campaigns always have fresh angles to test. Based in Cape Town, working with brands across South Africa and abroad.
 Same three ads for six months… anyways . New statics, UGC-style ads and short-form video every week, briefed from what's selling.
-Ads wear out. anyways. runs an AI creative studio that makes new statics, UGC-style ads and short-form video every week, briefed from the numbers, so your Meta, TikTok and Google campaigns always have fresh angles to test.
 Get your free audit →
 What the studio makes
 Statics in feed, square and story sizes, built around one clear hook each.
@@ -409,7 +426,7 @@ Retouching and grading so AI work and real shoot footage look like one brand.
 Briefed from what's selling
 Every week we look at which hooks and angles are winning in your Meta ads and Google campaigns and brief the next round from that. Real products and real people stay real: we use AI to make more variations, faster, not to fake reviews or results.
 For the strongest results we mix studio work with footage from a shoot day at your business.
-Questions
+AI creative studio questions, answered
 What is AI ad creative?
 Ad images and videos made with AI tools and edited by people, so you can test many more angles every week than a traditional shoot allows.
 Will the ads look fake?
@@ -434,9 +451,9 @@ AI agents and automation AI agents set up around your business, so the busywork 
 # https://anyways.co.za/email-marketing
 
 anyways. / Services / Email & SMS
-Email and SMS that bring buyers back .
+Email and SMS marketing in South Africa that brings buyers back .
+anyways. sets up and runs Klaviyo email and SMS for South African brands: the automated flows that make money in the background, and campaigns for launches and sales like Black Friday. Based in Cape Town, working with brands across South Africa and abroad.
 A list of thousands, one newsletter a year… anyways . Klaviyo flows and campaigns that turn first-time buyers into regulars.
-anyways. sets up and runs Klaviyo email and SMS for South African brands: the automated flows that make money in the background, and campaigns for launches and sales like Black Friday.
 Get your free audit →
 The flows we build first
 Welcome: turns a new subscriber into a first order.
@@ -447,7 +464,7 @@ Lead nurture for service businesses: from first enquiry to booking.
 Campaigns that land
 Designed emails for launches and sales, like the early-access Black Friday email we made for Praia Eyewear . For The Collective Club we built nurture flows that walk a lead from a first class to a membership.
 Email works best with steady new subscribers, so we usually pair it with Meta ads and a store or site that captures emails properly ( Shopify , websites ).
-Questions
+Email & SMS questions, answered
 Which email platform do you use?
 Klaviyo for most online stores. We can work with what you have if it does the job.
 Do you do SMS too?
@@ -472,9 +489,9 @@ AI agents and automation AI agents set up around your business, so the busywork 
 # https://anyways.co.za/ai-agents
 
 anyways. / Services / AI agents and automation
-AI agents that do the busywork .
+AI agents for South African businesses that do the busywork .
+An AI agent is an assistant that does tasks for you, not just answers questions. anyways. sets up AI agents around your marketing so reporting, follow-up and checks happen on time, and builds a strategy brain your team can ask about your brand, offers and playbook. Based in Cape Town, working with brands across South Africa and abroad.
 Hours lost to reports, follow-ups and checking dashboards… anyways . AI agents set up around your business, so the busywork happens on its own.
-An AI agent is an assistant that does tasks for you, not just answers questions. anyways. sets up AI agents around your marketing so reporting, follow-up and checks happen on time, and builds a strategy brain your team can ask about your brand, offers and playbook.
 Get your free audit →
 What is an AI agent?
 A chatbot answers questions. An AI agent does work: it reads your data, follows steps you've agreed, and hands you the result. For example, it can pull last week's ad numbers and write the report, flag an ad that's suddenly costing too much, or make sure every new lead gets a reply.
@@ -488,7 +505,7 @@ Your brand rules, offers, prices, past campaigns and playbook, all in one AI you
 Recent AI work
 For The Collective Club , a Pilates club in Cape Town, we built a strategy brain and an ads monitor for the team, alongside the website, ads and email.
 Agents work best on clean data, so we usually start with tracking and reporting. Want new ads made with AI too? See the AI creative studio .
-Questions
+AI agents and automation questions, answered
 What is the difference between an AI agent and a chatbot?
 A chatbot answers questions. An AI agent does tasks: it reads your data, follows set steps and hands you a result, like a weekly report or a flagged ad.
 Will AI agents replace my team?
@@ -591,3 +608,437 @@ Get your free audit .
 Tell us the bad part in a 30-second form. Within 24 hours you get a straight answer on what's broken and a first plan to fix it. No pitch deck, no card.
 Get your free audit → Book a free 30-minute call
 Or email wessel@anyways.co.za .
+
+# https://anyways.co.za/work/
+
+anyways. / Work
+Our work: real brands you can look up .
+Case studies from anyways., a digital marketing and AI agency in Cape Town. Each one shows the bad part the brand came in with, what we did across ads, websites, content and email, and where it stands now.
+The Collective Club Pilates club · Cape Town. New site live in under a week. Shoots, ads and emails right behind it.
+Praia Eyewear Sunglasses · Shopify. An offer that still made money on every order, and a two-week sale run across ads, email and Google.
+Get your free audit .
+Tell us the bad part in a 30-second form. Within 24 hours you get a straight answer on what's broken and a first plan to fix it. No pitch deck, no card.
+Get your free audit → Book a free 30-minute call
+Or email wessel@anyways.co.za .
+
+# https://anyways.co.za/guides/
+
+anyways. / Guides
+Marketing guides for South African businesses .
+Straight answers to the questions owners ask before they spend on marketing: what websites, ads and SEO really cost in South Africa, what's worth it, and how to show up in Google and AI answers. Written by Wessel Breunissen at anyways., a digital marketing and AI agency in Cape Town.
+How much does a website cost in South Africa A small business website in South Africa costs about R7,500 to R20,000 once-off in 2026, plus domain, hosting and upkeep. What drives the price.
+What Facebook ads really cost in South Africa Facebook ads have no fixed price in South Africa. You set the budget, an auction sets the cost per result. What drives it and how much to spend.
+How to get your business on ChatGPT and Google AI Claim your business in ChatGPT Business Hub, let AI crawlers in, answer real questions on your site, fix your Google profile and earn real reviews.
+How much does SEO cost in South Africa, and is it worth it SEO in South Africa usually costs R3,800 to R13,000 a month. What cheap and proper packages include, how long it takes, and when it's worth it.
+Get your free audit .
+Tell us the bad part in a 30-second form. Within 24 hours you get a straight answer on what's broken and a first plan to fix it. No pitch deck, no card.
+Get your free audit → Book a free 30-minute call
+Or email wessel@anyways.co.za .
+
+# https://anyways.co.za/guides/website-cost-south-africa
+
+anyways. / Guides / Website cost
+How much does a website cost in South Africa .
+By Wessel Breunissen , founder of anyways., Cape Town · Published 3 December 2026 · 8 min read
+A small business website in South Africa usually costs R7,500 to R20,000 once-off in 2026, according to ProCompare. A simple one-page site starts around R3,800, an online store sits around R13,000 to R25,000, and custom builds run R38,000 and up. Then budget monthly for hosting, your domain and maintenance.
+The short answer: typical ranges by type of site
+Most South African small businesses pay somewhere between R7,500 and R20,000 for a proper business website, and more for an online store or a custom build. These are ProCompare's 2026 figures, based on quotes from web designers on its platform. They cover the build only.
+Type of site Once-off build (2026) What you usually get
+Simple one-page or personal site R3,800 to R6,300 (average R5,000) A template on a CMS, a few sections, contact details, your logo and photos.
+Small business website R7,500 to R20,000 (average R14,000) Several pages (home, services, about, contact), a contact form, basic SEO set-up, mobile layout.
+Online store R13,000 to R25,000 (average R19,000) Product pages, cart, checkout, a payment gateway, delivery options.
+Custom website R38,000 to R88,000 Your own design, often 25+ pages, custom features or integrations.
+Online stores have the widest spread. ProCompare's e-commerce guide puts entry-level stores at R6,000 to R25,000, growing SME stores at R30,000 to R85,000, and custom or enterprise builds at R85,000 to R500,000 and up. It also says a basic store on a dedicated platform takes at least 100 hours to set up.
+So when one quote says R6,000 and another says R60,000, both can be honest. They're usually quoting for different things.
+What drives the price?
+The price follows the hours, and the hours follow what you ask for. These are the things that move a quote most:
+Number of pages. Five pages is a different job to thirty. Each service, location or product range that needs its own page adds time.
+Who writes the words. If you hand over finished copy, the build is quicker. If the designer writes it, that's real work and should be on the quote.
+Photos and video. Stock photos are cheap. A shoot at your business costs more but makes the site look like you, not like everyone else.
+Bookings, forms and payments. A contact form is simple. Online bookings, member logins or taking payments needs set-up and testing.
+Online store. Every product needs photos, a description, a price and stock. Fifty products is a lot of data entry before anyone talks about design.
+Integrations. Linking the site to your booking system, CRM, email platform or accounting software adds hours.
+Template or custom design. A good template gets you live fast. A custom design takes more rounds and more time.
+Who builds it. A freelancer, an agency and you on a Sunday afternoon all cost very different amounts. More on that below.
+Monthly costs people forget
+A website costs money every month, not just once. Budget for a domain, hosting, maintenance and any paid apps or plugins on top of the build.
+Running cost What it costs Where the number comes from
+.co.za domain R110 a year at xneelo; R197 a year at Afrihost, or free with its shared hosting The providers' own price pages, VAT included at xneelo
+Hosting R99 to R439 a month on xneelo's shared plans; R150 to R250 a month for a mid-tier plan xneelo's hosting page; ProCompare's running costs guide
+Maintenance R199 to R500 a month for basic care; R1,500 to R3,500 for business sites; R3,800 to R8,000+ for premium or e-commerce ProCompare's running costs guide
+SSL certificate Often free (Let's Encrypt) with hosting; paid certificates from R1,299 a year ProCompare's running costs guide
+Plugins and apps Premium WooCommerce extensions R1,100 to R2,400+ each a year; Shopify apps priced per app ProCompare's running costs guide
+ProCompare's example for a professional service site comes to about R1,900 a year for hosting and the domain, plus R11,400 a year for maintenance. That maintenance line is the one that catches people out.
+Email is the other one. Many hosting plans include mailboxes on your domain. If you use Google Workspace or Microsoft 365 instead, you pay per user per month, so check the current price for your team size.
+Maintenance isn't optional on WordPress. Plugins and the core software need updates, or the site slows down, breaks or gets hacked. On Shopify or Wix the platform handles that part, but someone still has to keep products, prices and pages up to date.
+Builder (Wix or Shopify) vs WordPress vs custom: what you get for the money
+Builders cost less up front and more every month. WordPress costs more to set up well and less to run. Custom costs the most and only makes sense when the other two can't do the job.
+Website builders: Wix, Squarespace and Shopify
+You pay a monthly plan that includes hosting, security and updates. Shopify's published plans, billed yearly, are US$19 a month for Basic, US$49 for Grow and US$299 for Advanced, or US$25, US$65 and US$399 if you pay month to month. If you use a payment provider other than Shopify Payments, Shopify adds a fee of 2%, 1% or 0.6% per sale depending on the plan. Prices are in US dollars, so the rand amount moves with the exchange rate.
+Builders are a good fit if you want to edit the site yourself and don't want to think about servers. For an online store, Shopify is hard to beat on checkout and reliability. See our Shopify page if that's your route.
+WordPress
+The software is free. You pay for hosting, a theme, any premium plugins and someone to keep it updated. It can do almost anything, which is both the upside and the risk: a site with thirty plugins is slow and fragile. Done properly, it's a cheap site to run for years.
+Custom build
+Code written for your business. It makes sense for unusual features, heavy integrations or big traffic. For a five-page service business it's usually money you don't need to spend.
+Freelancer vs agency vs DIY
+DIY costs the least in rand and the most in time. A freelancer is usually cheaper than an agency. An agency costs more but brings more hands and usually more than just the build.
+DIY on a builder. Fine for a first site or a side business. The catch is the hours, and the result often looks like a template because it is one.
+Freelancer. Good value when you find a good one. Ask what happens when they're on leave, sick or busy with a bigger client, and who has the logins.
+Agency. A team for design, copy, photos, SEO and ads. Worth it when the website is part of how you get customers, not just a digital business card.
+Whoever builds it, the site should be in your name: domain, hosting account and admin login. You should be able to walk away with all of it.
+Red flags in a website quote
+A low price isn't the red flag. Vague quotes and things you don't own are.
+The domain is registered in their name. If you fall out, you can lose your own web address.
+No list of pages or features. A single number with no scope means the arguments happen later.
+Unlimited revisions. Sounds kind. Usually means no plan.
+No mention of mobile, speed or SEO basics. Plenty of your visitors will be on a phone, and Google reads the site too.
+Monthly fees with no detail. You should know what the monthly amount pays for: hosting, updates, backups, edits, or all four.
+A lock-in contract where you can't take the site with you. Rent-a-site deals can work, but read the exit terms.
+What to ask before you sign
+Ask enough questions that you could compare two quotes line by line. These cover most of it:
+What exactly is included: how many pages, which features, who writes the copy, who supplies photos?
+What will it cost every month after launch, and what does that pay for?
+Whose name are the domain and hosting in, and will I get full admin access?
+Can I edit text and photos myself, and will you show me how?
+How long until it's live, and what do you need from me to hit that date?
+What happens if something breaks after launch?
+Is basic SEO included: page titles, descriptions, Google Business Profile link, a sitemap, a fast mobile site?
+Can I see two or three sites you've built for businesses like mine?
+If you're planning for search as well, our guide to what SEO costs in South Africa covers the next step, and getting your business onto ChatGPT explains why a clear, well-built site matters for AI answers too.
+We build websites for small South African businesses , like the WordPress site with Glofox bookings we put live for The Collective Club in under a week. If you'd like a second opinion on your current site or a quote you've received, ask for a free audit .
+Questions, answered
+How much does a website cost per month in South Africa?
+Expect at least hosting and a domain, which can be under R150 a month for a small site on a shared plan. Add maintenance if someone else keeps it updated: ProCompare puts basic care at R199 to R500 a month and business sites at R1,500 to R3,500.
+How much does an ecommerce website cost in South Africa?
+ProCompare's 2026 price guide puts an online store at R13,000 to R25,000, with an average of R19,000. Bigger stores with many products, custom design or integrations go well past that, and you also pay a monthly platform fee such as a Shopify plan.
+How much do web designers charge in South Africa?
+It depends on the size of the job more than the person. ProCompare's figures for a business website run from R7,500 to R20,000, and custom work from R38,000. Ask every designer for a written scope so you can compare like with like.
+How much is a 10 page website?
+Price guides don't charge by page count, but most quotes treat a 10-page site as a small business website, which ProCompare's 2026 figures put at R7,500 to R20,000 once-off. Custom design or features like bookings and payments push it towards ProCompare's custom range, from R38,000.
+Do website design prices differ in Cape Town?
+The price guides quoted here are national, not city by city. Whether you're in Cape Town or anywhere else, the scope, the copy, the photos and who builds it are what move the quote.
+Sources
+ProCompare: Website design prices (Pricelist 2026) (read 3 December 2026)
+ProCompare: Website development prices 2026 (read 3 December 2026)
+ProCompare: The real cost of an e-commerce website in SA (read 3 December 2026)
+ProCompare: Website running costs (read 3 December 2026)
+Shopify: Pricing (read 3 December 2026)
+xneelo: Web hosting (read 3 December 2026)
+xneelo: Domain names (read 3 December 2026)
+Afrihost: Domains (read 3 December 2026)
+Get your free audit .
+Tell us the bad part in a 30-second form. Within 24 hours you get a straight answer on what's broken and a first plan to fix it. No pitch deck, no card.
+Get your free audit → Book a free 30-minute call
+Or email wessel@anyways.co.za .
+Read next
+Website design A fast site that looks the part and turns visitors into bookings, leads or sales.
+How to get your business on ChatGPT and Google AI Claim your business in ChatGPT Business Hub, let AI crawlers in, answer real questions on your site, fix your Google profile and earn real reviews.
+How much does SEO cost in South Africa, and is it worth it SEO in South Africa usually costs R3,800 to R13,000 a month. What cheap and proper packages include, how long it takes, and when it's worth it.
+
+# https://anyways.co.za/guides/facebook-ads-cost-south-africa
+
+anyways. / Guides / Facebook ads cost
+What Facebook ads really cost in South Africa .
+By Wessel Breunissen , founder of anyways., Cape Town · Published 3 December 2026 · 7 min read
+Facebook ads in South Africa cost whatever budget you set. Meta has no fixed price, and you can pause any time. What you pay per click, lead or sale comes from an auction. A sensible starting budget buys about 50 results a week per ad set, which is when Meta says delivery settles. Meta adds 15% VAT on top.
+How much should a small business spend on Facebook ads each month?
+Enough to get about 50 results a week from each ad set. That's the number Meta uses: an ad set usually leaves the learning phase after about 50 results in the week after its last significant edit, and costs swing more while it's still learning. Meta's own pricing overview says there's no one-size-fits-all answer and recommends a budget that can run for at least seven days. So the right budget isn't a fixed rand amount. It's your cost per result times 50, per week.
+Here's the sum with made-up numbers, so you can swap in your own:
+Say a lead for your business costs around R100 through ads.
+50 leads a week is R5,000 a week, or about R714 a day.
+Over a month that's roughly R21,700 for one ad set, before VAT.
+If that's more than you can spend, you have three honest options, all from Meta's own advice on "Learning Limited" ad sets:
+Optimise for something that happens more often. Meta's example is moving from purchases to add to cart. A cheaper, more frequent event gives the system enough data on a smaller budget.
+Run fewer ad sets. Five ad sets on a small budget means five things that never finish learning. One or two with the full budget learn faster.
+Widen the audience. A bigger audience gives Meta more people who might take the action.
+Two things about how the budget behaves. A daily budget is an average, not a cap: Meta may spend up to 75% more than it on a good day and less on others. Over a calendar week (Sunday to Saturday) it won't spend more than seven times your daily budget. And Meta sets a minimum budget per ad set that depends on your country, currency, objective and bid strategy. Ads Manager shows a warning if you're under it.
+How does Meta charge for Facebook and Instagram ads?
+You pay for what an auction decides, up to the budget you set. Every time someone could see an ad, Meta runs an auction between the ads aimed at that person. The winner is the ad with the highest "total value", which Meta says is a mix of three things:
+Your bid: what you're willing to pay for the result you want. Most small accounts let Meta bid automatically.
+Estimated action rate: how likely this person is to click, enquire or buy from this ad.
+Ad quality: feedback such as people hiding the ad, and signs of clickbait or withheld information.
+The useful bit: Meta says a more relevant ad can win against ads with higher bids. Better ads cost less per result.
+For most goals you're charged per 1,000 impressions (CPM). Some goals let you pay per link click (CPC) instead, and then you aren't charged if nobody clicks. Either way, the number that matters is your cost per result: per lead, booking or sale. That's CPM and CPC rolled up with how well your ad and page convert.
+Meta bills you when your spend reaches your payment threshold, and on your monthly bill date. If your ad account's "sold to" address is in South Africa, Meta has added VAT to ad charges since 1 May 2019. VAT in South Africa is 15%. If you're a VAT vendor, add your VAT number in payment settings so it shows on your receipts.
+What makes Facebook ads cost more in South Africa?
+Competition for the same people, weak ads and broken tracking. Meta lists the main drivers itself:
+Audience. A small or very specific audience, especially a high-income one, costs more because more advertisers want it.
+Industry. Meta names fashion, beauty and e-commerce as more competitive.
+Season. Meta says costs often spike around Black Friday, Cyber Monday and the holidays, when more businesses advertise. In South Africa that's late November through December. Plan for dearer results then, and don't judge a new campaign on its Black Friday week.
+Objective. Paying for a sale costs more than paying to be seen. That's expected, not a problem.
+Creative. Meta's delivery reads the ad itself to decide who sees it. Ten versions of the same idea compete with each other. Three genuinely different ideas (a founder talking to camera, a customer story, a product demo) can each find different buyers.
+The offer. A clear reason to act now lifts click and conversion rates, which lowers what each result costs.
+Tracking. The pixel only sees what the browser lets it see. Meta recommends running the Conversions API alongside the pixel, sending the same events from your server and deduplicating them so a sale isn't counted twice. If Meta can't see who bought, it optimises for the wrong people and your cost per sale rises.
+What about benchmarks? We didn't find a South African cost-per-click or CPM figure with a clear date, currency and method that we'd trust you to set a budget by. Costs swing with your industry, the season and your ads. Your own first two weeks of data will tell you more than any average.
+Boost post or Ads Manager: which costs less per result?
+For sales and leads, Ads Manager usually does, because boosting gives you fewer goals to optimise for. Meta's own comparison says a boosted post may optimise for page likes, comments, shares or awareness, while ads built in Ads Manager can optimise for website conversions, leads, shop orders and more. If Meta is chasing likes, it finds people who like things, not people who buy.
+Ads Manager also gives you more placements (Stories, Reels, Messenger, WhatsApp Status), detailed targeting, lookalike audiences and formats like carousels. Boosting has its place. Meta itself suggests it for engagement and brand awareness, and it's a quick way to put money behind a post that's already doing well.
+One trap: if you boost from the Facebook or Instagram app on an iPhone or iPad, Apple may add a service fee of 30% of your ad payment. Meta says this fee goes to Apple. Boost from a computer or through Meta Business Suite and you avoid it.
+Ad spend and management fees are two different numbers
+Ad spend goes to Meta. A management fee goes to whoever runs the ads. Keep them apart when you compare quotes.
+Ad spend is charged by Meta straight to your card or ad account, plus VAT. You control it and you can pause it any time.
+Management covers setup, tracking, testing and reporting. Agencies and freelancers charge for this in different ways.
+Creative (photos, video, UGC, statics) is sometimes included and sometimes billed separately. Ask.
+A quote that lumps everything into one number makes it hard to see how much is actually reaching Meta. Ask for the split, and make sure the ad account is in your name so you keep the data if you change who runs it. That's how our Meta ads work is set up: you pay Meta directly for the spend.
+How do you tell if Facebook ads are working?
+Compare your cost per lead or sale with what that customer is worth to you. Clicks, likes and reach don't pay the bills.
+Work out your ceiling first. Take what an order makes after stock, shipping, packaging, payment fees and VAT. That's the most a sale can cost in ads before you lose money on it. We did exactly this for Praia Eyewear before their Black Friday campaign.
+For leads, follow them to the till. A cheap lead who never answers costs more than a dearer one who books. Track cost per booked call or per customer, not only cost per form fill.
+Give it time. Meta recommends judging your cost per result after about 50 results since your last significant edit. Changing targeting, creative, the optimisation event or adding a new ad can send an ad set back into learning, and so can a big budget jump.
+Check the whole business. Once a month, divide total sales by total ad spend. Meta and Google Analytics will never agree exactly, but this number doesn't depend on either.
+If people click but don't buy, the problem is usually the page, not the ad. A slow or confusing landing page wastes clicks you've already paid for. Our website cost guide covers what a page that converts should include.
+Are Facebook ads worth it for your business?
+They're worth it when you can afford enough results for Meta to learn, and each result is worth more than it costs. A quick check:
+Do you know what a customer is worth to you, and what you can pay to get one?
+Can your budget buy around 50 results a week on the event you'll optimise for, or a more frequent one?
+Is your pixel set up, ideally with the Conversions API?
+Do you have a page or offer that gives people a reason to act now?
+Can you make new ads every few weeks, with different ideas and not just new colours?
+Can someone answer leads within minutes?
+Four or more yeses and ads are likely worth a proper test. Fewer than that, and fixing the gaps first will save you money. People also find businesses through search and AI answers, which is covered in how to show up on ChatGPT .
+Want a second opinion on your current ads, tracking and budget? Ask for the free audit and we'll tell you what we'd change.
+Questions, answered
+How much does it cost to boost a post on Facebook in South Africa?
+You choose the amount: boosting uses the budget and duration you set, plus 15% VAT. Boost from a computer or Meta Business Suite rather than the iPhone or iPad app, where Apple may add a 30% service fee.
+Is boosting Facebook posts worth it?
+For engagement and awareness it can be, and Meta suggests it for that. For leads and sales, Ads Manager is usually better because it can optimise for conversions instead of likes and comments.
+What is the minimum budget for Facebook ads in South Africa?
+Meta sets a minimum per ad set that varies by country, currency, objective and bid strategy, and Ads Manager warns you if you're below it. Meta's pricing page suggests starting with at least US$5 and running for more than six days. That gets ads running, but a budget that buys about 50 results a week is what lets Meta learn.
+Do you pay VAT on Facebook ads in South Africa?
+Yes. Since 1 May 2019 Meta adds VAT to ad charges for accounts with a South African "sold to" address, at the 15% standard rate. VAT vendors can add their VAT number in payment settings so it shows on receipts.
+Are Facebook ads worth it for a small business?
+They are when each customer is worth more than it costs to get one through ads and your budget is big enough for Meta to learn. If you don't know your numbers yet, work them out before you spend.
+Sources
+Meta for Business: Facebook and Instagram ads pricing and cost: An overview (read 3 December 2026)
+Meta Business Help Centre: About the learning phase for ad sets in Meta Ads Manager (read 3 December 2026)
+Meta Business Help Centre: About Learning Limited (read 3 December 2026)
+Meta Business Help Centre: Significant edits and learning phase (read 3 December 2026)
+Meta Business Help Centre: Cost per optimisation event (read 3 December 2026)
+Meta Business Help Centre: About daily budgets (read 3 December 2026)
+Meta Business Help Centre: Best practices for minimum budgets (read 3 December 2026)
+Meta Business Help Centre: About ad auctions (read 3 December 2026)
+Meta Business Help Centre: Charges for Meta ads that don't receive impressions or clicks (read 3 December 2026)
+Meta Business Help Centre: Why did I get charged twice for my Facebook ad? (read 3 December 2026)
+Meta Business Help Centre: About South Africa value added tax (VAT) (read 3 December 2026)
+SARS: Value-Added Tax (standard rate 15%) (read 3 December 2026)
+Meta Business Help Centre: The cost of Instagram ads (read 3 December 2026)
+Meta Business Help Centre: The difference between boosted posts and Meta ads (read 3 December 2026)
+Meta Business Help Centre: About boosted posts (Apple 30% service fee) (read 3 December 2026)
+Meta Business Help Centre: Best practices for Conversions API to help improve ad performance (read 3 December 2026)
+Meta Business Help Centre: About deduplication for Meta Pixel and Conversions API events (read 3 December 2026)
+Get your free audit .
+Tell us the bad part in a 30-second form. Within 24 hours you get a straight answer on what's broken and a first plan to fix it. No pitch deck, no card.
+Get your free audit → Book a free 30-minute call
+Or email wessel@anyways.co.za .
+Read next
+Meta ads Offers that convert, fresh angles every week, and tracking Meta can learn from.
+How much does a website cost in South Africa A small business website in South Africa costs about R7,500 to R20,000 once-off in 2026, plus domain, hosting and upkeep. What drives the price.
+How to get your business on ChatGPT and Google AI Claim your business in ChatGPT Business Hub, let AI crawlers in, answer real questions on your site, fix your Google profile and earn real reviews.
+
+# https://anyways.co.za/guides/get-your-business-on-chatgpt
+
+anyways. / Guides / ChatGPT and AI answers
+How to get your business on ChatGPT and Google AI .
+By Wessel Breunissen , founder of anyways., Cape Town · Published 3 December 2026 · 8 min read
+To get named by ChatGPT, Gemini and Google's AI Overviews, be easy to find and easy to trust. Claim your business in ChatGPT Business Hub if you're eligible, let AI crawlers read your site, answer real customer questions, complete your Google Business Profile, collect real reviews and get mentioned on the sites these answers cite.
+The short answer: what are the 6 things that matter?
+Six things do most of the work. None of them are tricks, and most of them are plain SEO done properly.
+Claim your business in ChatGPT Business Hub , if your business type and country are eligible.
+Let the AI crawlers in. If your site blocks them, you can't be quoted. Check your robots.txt and your hosting firewall.
+Answer real questions on your own pages. One page per service, with the answer in the first lines: what you do, where, for whom, and how it works.
+Get your Google Business Profile right. Verified, complete, and with the same name, address and phone number as your website.
+Collect real reviews. Steadily, from real customers, and reply to them.
+Be mentioned on other sites. Directories, local press, "best of" lists and forums are where AI tools go to check that you're real.
+Then check what the AI tools say about you every month, because the answers move.
+How do you claim your business in ChatGPT?
+Use OpenAI's Business Hub . OpenAI's help article says "Business Hub lets you claim your business in ChatGPT", manage your business details and product information, and see insights, including "mentions and website clicks". Eligible ecommerce and online service businesses can also set up a business agent that answers customer questions.
+To claim, sign in to ChatGPT on the web, open Business Hub and search for your business by name. Then verify that you own it. OpenAI lists four ways, and which ones you get depends on the listing:
+Business phone , by text or automated call
+Business email
+Website domain , by adding a DNS TXT record
+Shopify , by connecting your store
+Two catches for South African businesses. Eligibility depends on your business type, location and the verification methods available. And OpenAI says "Outside the U.S., some listings can be claimed using the business phone number or website domain", while adding a new local listing is generally unavailable. No Ads account needed.
+Claiming is housekeeping, not a ranking boost. OpenAI says it "doesn't guarantee increased visibility or give you direct control over ChatGPT's independent recommendations." The rest of this guide is what earns the mention.
+What's the difference between SEO, AEO and GEO?
+Three names for showing up in three places, on the same foundation. SEO is ranking in Google's normal results and on Maps. AEO (answer engine optimisation) is being the answer that gets shown, like an AI Overview or a featured snippet. GEO (generative engine optimisation) is being named when someone asks ChatGPT, Gemini or Perplexity who to use.
+Where you show up What it takes How you check it
+SEO Google results and Google Maps A site Google can read, one page per service, reviews and links from other sites Search Console, a Google search from your area
+AEO AI Overviews, AI Mode, snippets, voice answers Clear questions with short, direct answers on your pages Search the question on Google and see whose page is quoted
+GEO ChatGPT, Gemini, Perplexity, Copilot, Claude AI crawlers allowed, quotable facts, the same details about you across the web Ask the tools about your category and your business name
+Google says optimising for its AI features "is optimizing for the search experience, and thus still SEO". We explain how we handle each one on our SEO, AEO and GEO page .
+How do you check where you stand today?
+Ask the AI tools the questions your customers would ask, and write down who gets named. Here's the method we use on our own agency:
+Pick 5 or 6 questions. Mix category questions ("best plumber in Durbanville", "dentist in Sea Point open on Saturdays") with one brand question ("what is [your business name]").
+Ask each one in Google AI Mode and in ChatGPT with search on. Use a fresh, signed-out Google session if you can, so your own history doesn't flatter the result.
+Record three things per answer: were you named, was the description correct, and who was named instead.
+Open the sources the answer links to. That's your shopping list.
+When we ran this on our own agency in November 2026, Google's AI described us correctly when asked by name, but didn't name us for category questions yet. The businesses it did name had what we lacked: lots of Google reviews (ChatGPT quoted their counts), listings on directory sites the AI cited, and prices published in a format it could put in a table. It told us exactly what to fix first.
+How do you make your website readable for AI?
+Make sure the crawlers can get in, then make every page easy to quote. Here's what that means in practice.
+Let the right crawlers in
+OpenAI runs a crawler called OAI-SearchBot, which it uses "to surface websites in search results in ChatGPT's search features". Its own docs are blunt: "Sites that are opted out of OAI-SearchBot will not be shown in ChatGPT search answers". ChatGPT's help centre adds that your host or CDN must allow OpenAI's published searchbot IP addresses. Some security settings block bots without you knowing.
+GPTBot, OpenAI's training crawler, is separate: "Each setting is independent of the others", so you can stay out of training and still appear in ChatGPT search. After you change robots.txt, OpenAI says it can take about 24 hours for its systems to adjust.
+For Google, a page must be indexed and eligible to show in Google Search with a snippet to appear as a link in its AI features. If you've set a page to noindex or nosnippet, don't expect it in AI Overviews.
+Write answer-first pages
+Put the answer at the top. A service page should say what you do, where you work and who it's for in the first two sentences, before the brand story. Use your customers' words. If people ask "how much does a bathroom renovation cost in Cape Town", have a page that answers it.
+Add an FAQ with the questions you get on WhatsApp every week, each with a direct answer. This is the core of AEO .
+Schema helps, but it isn't magic
+Structured data (schema) tells search engines what each part of a page is: your business, address, hours and FAQs. It's good practice. But Google says plainly: "Structured data isn't required for generative AI search, and there's no special schema.org markup you need to add." So do it, and don't believe anyone who sells it as the secret.
+llms.txt: a proposal, not a requirement
+llms.txt is a text file at the root of your site that summarises who you are for AI tools. Its own website calls it "a proposal to standardise" this, published in September 2024. It isn't an official standard, and the big engines haven't confirmed they use it. Google's guidance says you "don't need to create new machine readable files, AI text files, markup, or Markdown to appear in Google Search", while also saying it's fine to make one.
+We add one to the sites we build because it's quick and does no harm. Don't expect it to move anything on its own.
+Why do your Google Business Profile and reviews matter so much?
+Because for local questions, AI answers lean on the same signals as Google Maps, and reviews are one of the strongest. Google's own help page says local results are mainly based on relevance, distance and prominence, that "More reviews and positive ratings can help your business's local ranking", and that "There's no way to request or pay for a better local ranking on Google."
+Google also says businesses with complete and accurate info are more likely to show up. So:
+Verify your profile and fill in everything: categories, services, hours, service areas, photos.
+Keep your details identical everywhere. Same business name, address and phone number on your site, your profile and every listing.
+Ask for reviews in the normal flow of business. Google lets you make a review link or QR code, and suggests putting it on receipts, in thank-you emails, at the end of a chat, or printed in your store. A WhatsApp message after a job works well too.
+Reply to reviews, short and personal.
+Never pay for reviews. Google counts incentives, like discounts in exchange for a review, as fake engagement, and says it is "strictly prohibited".
+How do you get mentioned where AI looks?
+Show up on the sites the AI answers already cite for your category. You found those in your check above, so start there.
+Directories and listings that matter in your industry. Claim and complete them with the same details as your profile.
+"Best of" lists and roundups. If a local blog or directory ranks businesses like yours, ask how to be considered. Don't pay for a fake review.
+Local press and industry sites. A real story gets picked up more than a press release about yourself.
+Forums and Reddit. Answer questions in your field honestly, as yourself. No link spam.
+How do you track it month to month?
+Re-ask the same questions once a month and log the results in a sheet. Answers can change between runs, so watch the trend over a few months.
+Same questions, same tools, same setup every time.
+If you claimed your Business Hub profile, check its mentions and website clicks.
+Log named yes or no, described correctly or not, and who else was named.
+Check Search Console. Google says you can use it to see how people find your content through AI experiences like AI Overviews and AI Mode.
+What doesn't work?
+Most "AI SEO hacks" don't. Here are the myths we hear most.
+"We guarantee you'll show up in ChatGPT." Nobody can. ChatGPT's own help page says "Placement is not guaranteed", and Google says the same about indexing. Walk away from anyone who promises it.
+"You need special AI markup." Google says you don't. Good structure and clear content do the work.
+"Claim your Business Hub profile and ChatGPT will recommend you." OpenAI says claiming doesn't guarantee more visibility.
+"Add llms.txt and you're done." It's a proposal, not a switch.
+"Write 200 AI blog posts." Google's guidance asks for helpful, non-commodity content. Thin, copy-paste pages give an AI nothing new to quote.
+"AI killed SEO." AI answers are built on pages search engines already trust.
+The boring version wins: a clear site, a complete profile, real reviews and honest mentions. For costs, read how much SEO costs in South Africa . And if your site needs rebuilding first, see what a website costs .
+Want to know what Google and ChatGPT say about your business right now? Ask for a free audit and we'll show you.
+Questions, answered
+How do I get my business to show up on ChatGPT?
+Claim your business in ChatGPT Business Hub if your business type and country are eligible, and allow OpenAI's OAI-SearchBot in your robots.txt and hosting firewall. Then make sure your site clearly says what you do and where, and build reviews and mentions on other sites.
+How do I rank in Google's AI Overviews?
+There's no separate ranking to chase: your page must be indexed and eligible to show in Google Search with a snippet. From there, clear answers to real questions and good SEO give you the best chance.
+What is AEO and GEO?
+AEO (answer engine optimisation) is getting your content used as the direct answer in AI Overviews, snippets and voice search. GEO (generative engine optimisation) is getting your business named in answers from ChatGPT, Gemini and Perplexity.
+Will AI replace SEO?
+Not so far. Google says optimising for its AI features is still SEO, and the AI tools build answers from pages search engines can already read and trust.
+Do I need an llms.txt file?
+It's optional. llms.txt is a proposal, not an official standard, and Google says you don't need AI text files to appear in its search. It's quick to add and does no harm.
+Sources
+OpenAI: Overview of OpenAI Crawlers (read 3 December 2026)
+OpenAI Help Center: Setting up your business on ChatGPT (read 3 December 2026)
+ChatGPT: Business Hub | Claim or Manage Your Business (read 3 December 2026)
+OpenAI Help Center: Searching the web with ChatGPT (read 3 December 2026)
+Google Search Central: Optimizing your website for generative AI features on Google Search (read 3 December 2026)
+Google Business Profile Help: Tips to improve your local ranking on Google (read 3 December 2026)
+Google Business Profile Help: Tips to get more reviews (read 3 December 2026)
+Google Business Profile Help: Create a Google link or QR code to request reviews (read 3 December 2026)
+llmstxt.org: The /llms.txt file (read 3 December 2026)
+Get your free audit .
+Tell us the bad part in a 30-second form. Within 24 hours you get a straight answer on what's broken and a first plan to fix it. No pitch deck, no card.
+Get your free audit → Book a free 30-minute call
+Or email wessel@anyways.co.za .
+Read next
+SEO, AEO and GEO Pages that rank, answers AI can quote, and a brand AI assistants name.
+How much does a website cost in South Africa A small business website in South Africa costs about R7,500 to R20,000 once-off in 2026, plus domain, hosting and upkeep. What drives the price.
+How much does SEO cost in South Africa, and is it worth it SEO in South Africa usually costs R3,800 to R13,000 a month. What cheap and proper packages include, how long it takes, and when it's worth it.
+
+# https://anyways.co.za/guides/seo-cost-south-africa
+
+anyways. / Guides / SEO cost
+How much does SEO cost in South Africa, and is it worth it .
+By Wessel Breunissen , founder of anyways., Cape Town · Published 3 December 2026 · 7 min read
+SEO in South Africa usually costs R3,800 to R13,000 a month, according to ProCompare's 2026 price list, though published prices run from R500 to R45,000 a month. It's worth paying for when people already search for what you sell and you can wait four months to a year for results.
+How is SEO priced in South Africa?
+Most SEO in South Africa is sold as a monthly retainer, with some once-off project work and the odd hourly rate. The retainer pays for ongoing work on your site and your Google listing. Project work is things like an audit, a site clean-up or a setup fee. Hourly billing is rare in published packages, though some cheap packages are really just a few hours a month.
+ProCompare's 2026 price list puts a monthly SEO package at R3,800 to R13,000 a month . The same page puts a once-off preliminary SEO audit at R10,000 to R31,000 , with an average of R21,000.
+A 2026 study of 31 South African SEO providers that publish a monthly price, reported on Bizcommunity, found entry-level prices from R500 to R20,000 a month , with the top published price at R45,000. Here's how the entry prices spread out:
+Entry price a month Providers (of 31) What the study says sits there
+Under R3,500 14 The busiest band, and the least specific about what you get
+R3,500 to R7,000 10 Where most SA agencies put their entry tier
+R8,500 to R10,000 3 Single-location local SEO with real work in it
+R15,000 and up 4 Established brands, more locations or national reach
+The monthly number isn't the whole bill. The same study found setup fees on top of the monthly rate (one provider charged R1,500, R2,500 and R3,500 across its three local packages), six-month minimum terms were common and one top tier needed twelve months. Some providers quote without VAT and some don't say. Ask for the full cost over the minimum term, VAT included, before you sign.
+What do you get in a cheap package vs a proper one?
+A cheap package usually buys a few hours and a report. A proper one buys changes to your actual pages, new content and someone who answers for the results. In the study above, one entry package was five hours of work a month. That's enough for a report and a few tweaks, not much more.
+Published packages show the difference clearly. A bottom tier typically covers research on a handful of keywords, work on a few core pages, Search Console and Analytics set-up and a monthly email report. A top tier covers every page and product, regular new content, technical fixes and more of someone's time. Neither is wrong. They're just different amounts of work.
+Whatever the price, get these in writing:
+Which pages get changed and how many new pages or articles you get a month.
+Technical fixes: speed, broken pages, titles and descriptions, how Google reads the site.
+Google Business Profile work if you serve customers in an area.
+Reporting on enquiries and sales, not only rankings.
+What you keep if you stop: the pages, the content and access to your accounts.
+And a red flag to walk away from: a guaranteed number one spot. Google's own advice on hiring an SEO says plainly that no one can guarantee a #1 ranking on Google, and that if someone does, find someone else.
+Local SEO vs national vs ecommerce SEO
+Local SEO is usually the cheapest, national costs more, and ecommerce depends mostly on how many products you have. Local is cheaper because you compete with a handful of businesses in your area, and your Google Business Profile does a lot of the work in Maps.
+Even so, prices vary wildly. The study found single-location local SEO priced from R500 a month at the bottom to R18,000 to R25,000 at the top. The R15,000-plus band was mostly established brands, multiple locations or national reach, because ranking across the country means beating bigger competitors on every search.
+We didn't find reliable published SA price ranges for ecommerce SEO, so here's what drives the cost instead:
+How many products and categories need titles, descriptions and proper copy.
+Duplicate pages from filters, sizes and colours, which confuse Google.
+Site speed and platform, whether that's Shopify, WooCommerce or something custom.
+Product data like price, stock and reviews, so Google can show them in results.
+A store with 30 products and a store with 3,000 are different jobs, so expect very different quotes.
+How long does SEO take to work?
+Plan on months, not weeks. In Google's own video on how to hire an SEO, Maile Ohye of Google said SEOs typically need four months to a year to make improvements and then see the benefit. Technical fixes can be picked up sooner. Ranking a new page for a competitive search takes longer.
+That's also why six-month minimum terms are common. It isn't only the agency protecting itself. Less than that and you often stop just before the work starts to show.
+Google's hiring advice suggests asking any SEO what results they expect and in what timeframe. A good answer is specific about what they'll do first and how they'll report on it. A vague promise of page one is not a good answer.
+Is SEO worth it for a small business?
+SEO is worth it when people already search for what you sell, you can wait a few months for it to build, and one new customer is worth a fair bit to you. If you need enquiries this month, start with Google Ads and build SEO alongside.
+It's usually worth it when:
+People search for your service in your area, like "physio Claremont" or "kitchen cupboards Durbanville".
+A customer is worth a lot over time, through repeat bookings, memberships or big-ticket jobs.
+You plan to be around for years, so the pages keep working after you stop paying for clicks.
+Start with Google Ads first when:
+The business is brand new and you need cash flow now.
+You want to test which searches actually turn into customers before you spend months ranking for them.
+Your market is tiny and nobody searches for it, in which case neither will move much and social or referrals might do more.
+A simple test: work out what one new customer is worth to you over a year, then how many new customers a month would cover the fee. If that number looks easy for your market, it's worth a proper go. We do this kind of work under SEO, AEO and GEO , often next to Google Ads so you get leads now while search builds.
+What can you do yourself for free?
+A lot, especially if you serve one town or suburb. Google's own advice says that if you run a small local business, you can probably do much of the work yourself. Two of the most useful tools are free:
+Google Business Profile. Google says creating a profile and listing your business is free. Add your services, hours and photos, post offers and news, and reply to every review.
+Google Search Console. A free Google service that shows the searches you appear for, how often people click and any problems Google has reading your pages.
+Then do the basics on your site:
+One page per service, and per area if you serve more than one, each with a clear title that says what and where.
+Answer the questions customers actually ask you on the phone, in plain words, on those pages.
+Keep your name, address and phone number the same everywhere you're listed.
+Ask happy customers for a Google review, every time.
+Check your site on your phone. If it's slow or fiddly, fix that first.
+If your website itself is the problem, our guide on what a website costs in South Africa covers that side. Hire help when you run out of time, hit technical problems you can't fix, or compete in a busy market where the basics aren't enough.
+SEO in 2026: AI answers change what ranking means
+Ranking now also means showing up in the AI answer at the top of Google and in chat assistants like ChatGPT. The good news is that the same work counts. Google says its AI features in Search are rooted in its core ranking and quality systems, and that optimising for them is still SEO. To be used in an AI Overview, a page has to be indexed and eligible to show in Search with a snippet.
+Google also says you don't need special AI files or extra markup to appear in its AI features, so be wary of anyone selling those as a must for Google. Search Console can show you how people find your content through AI Overviews and AI Mode.
+Assistants like ChatGPT are a separate story, with their own crawlers and sources. OpenAI now also runs a Business Hub where you can claim your business in ChatGPT, and we cover that and the rest in how to get your business on ChatGPT . When you compare SEO quotes in 2026, ask whether they check what Google's AI and the chat assistants say about you, not just where you rank.
+Want to know where your site stands before you spend anything? Ask for our free audit and we'll show you what's working and what's not.
+Questions, answered
+What do SEO packages in South Africa include?
+It varies a lot, so ask for it in writing. Entry packages often cover keyword research, work on a handful of pages, Search Console setup and a monthly report, while bigger ones add new content, technical fixes and every page of the site.
+Are there affordable SEO services in South Africa for small businesses?
+Yes, but check what the low price buys. In a 2026 study of 31 SA providers, 14 had entry prices under R3,500 a month, and one entry package was five hours of work a month.
+Is SEO still worth it in 2026 with AI search?
+Yes. Google says its AI features are built on its core ranking systems and that optimising for them is still SEO, so the same work helps you in normal results and AI answers.
+Can I do SEO on my own?
+You can do the basics yourself, and Google says most small local businesses can do much of the work. Set up your Google Business Profile and Search Console, write one clear page per service and keep asking for reviews.
+Why do SEO quotes in South Africa vary so much?
+Because the amount of work varies. A few hours and a report costs far less than new pages, technical fixes and content every month, and setup fees, minimum terms and VAT change the real total too.
+Sources
+ProCompare: How much does SEO marketing cost? (Pricelist, prices 2026) (read 3 December 2026)
+ProCompare: SEO package costs 2026 (read 3 December 2026)
+Bizcommunity: One agency charges R500 a month for local SEO, another charges R25,000 (study of 31 South African providers) (read 3 December 2026)
+Google Search Central: Do you need an SEO? (last updated 2026-06-05) (read 3 December 2026)
+Search Engine Roundtable: Google: Give SEOs 4-12 Months To See Positive Ranking Benefits (on Google's how to hire an SEO video, 2017) (read 3 December 2026)
+Google Search Central: AI features and your website (read 3 December 2026)
+Google Search Console Help: About Search Console (read 3 December 2026)
+OpenAI Help Center: Setting up your business on ChatGPT (Business Hub) (read 3 December 2026)
+Google Business Profile: Business Profile overview and FAQ (read 3 December 2026)
+Get your free audit .
+Tell us the bad part in a 30-second form. Within 24 hours you get a straight answer on what's broken and a first plan to fix it. No pitch deck, no card.
+Get your free audit → Book a free 30-minute call
+Or email wessel@anyways.co.za .
+Read next
+SEO, AEO and GEO Pages that rank, answers AI can quote, and a brand AI assistants name.
+How much does a website cost in South Africa A small business website in South Africa costs about R7,500 to R20,000 once-off in 2026, plus domain, hosting and upkeep. What drives the price.
+How to get your business on ChatGPT and Google AI Claim your business in ChatGPT Business Hub, let AI crawlers in, answer real questions on your site, fix your Google profile and earn real reviews.
