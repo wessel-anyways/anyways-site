@@ -14,19 +14,19 @@ Key facts:
 - Channels: Google Search, Performance Max, Shopping, YouTube, Meta (Facebook, Instagram), TikTok, Klaviyo email and SMS, Shopify, WordPress
 - Method: Say it (24-hour audit) → Pivot (plan ranked by impact, live the same week) → Fix (weekly tests and weekly reports until the number moves)
 
-## Prices (USD, checkout billed in ZAR)
-- Website creation: $850 once-off, live in 5 working days
-- Social media marketing (includes Meta ads management): $400 per month, ad spend paid by the client
-- Content production: half day $250 (5 edited videos, 15 edited photos); full day $500 (10 edited videos, 30 edited photos)
-- Google Ads, Meta, SEO/AEO/GEO, Shopify, email and AI agent work: priced per plan, before work starts
+## Packages (quoted per business after a free audit; no public price list)
+- Website creation: custom, mobile-first, live in 5 working days
+- Social media marketing (includes Meta ads management): monthly, ad spend paid by the client
+- Content production: half day (5 edited videos, 15 edited photos); full day (10 edited videos, 30 edited photos)
+- Google Ads, Meta, SEO/AEO/GEO, Shopify, email and AI agent work: planned and quoted per business, before work starts
 
 ## Services
 - [Google Ads](https://anyways.co.za/google-ads): anyways. runs Google Search, Performance Max, Shopping and YouTube campaigns for South African DTC and lead-gen brands. Every account starts with a 24-hour audit that says what's broken, then we fix it and report on the number that matters every week.
 - [SEO, AEO and GEO](https://anyways.co.za/seo): People now find businesses in three places: Google's results, the AI answer at the top of Google, and chat assistants like ChatGPT. SEO gets you into the first, AEO into the second and GEO into the third. anyways. does all three together, because they're built on the same thing: clear, true pages about what you do.
 - [Meta ads](https://anyways.co.za/meta-ads): anyways. runs Facebook and Instagram ads, plus TikTok, for South African brands that need sales, leads or bookings. We build campaigns around an offer that converts, test new creative angles every week and measure everything on cost per result.
-- [Social media marketing](https://anyways.co.za/social-media-marketing): Social media marketing from anyways. costs $400 a month. It is marketing, not just management: every post has a job, and the ones that work get ad budget behind them. We plan your content, write the posts, captions and hooks, and set up, run and optimise your Meta ads, with a monthly report on what actually moved.
-- [Website design](https://anyways.co.za/website-design): anyways. builds websites for $850 once-off. Custom design, built mobile-first, with your bookings, shop or enquiry form connected, SEO basics and tracking set up, live in 5 working days.
-- [Content production](https://anyways.co.za/content-production): anyways. films and photographs your business for ads and social. A half day is $250 for 5 edited videos and 15 edited photos. A full day is $500 for 10 edited videos and 30 edited photos. Shot list and hooks are planned with you before the shoot.
+- [Social media marketing](https://anyways.co.za/social-media-marketing): Social media marketing from anyways. is marketing, not just management: every post has a job, and the ones that work get ad budget behind them. We plan your content, write the posts, captions and hooks, and set up, run and optimise your Meta ads, with a monthly report on what actually moved.
+- [Website design](https://anyways.co.za/website-design): anyways. builds websites for owner-led brands. Custom design, built mobile-first, with your bookings, shop or enquiry form connected, SEO basics and tracking set up, live in 5 working days.
+- [Content production](https://anyways.co.za/content-production): anyways. films and photographs your business for ads and social. A half day gives you 5 edited videos and 15 edited photos. A full day gives you 10 edited videos and 30 edited photos. Shot list and hooks are planned with you before the shoot.
 - [Shopify stores](https://anyways.co.za/shopify): anyways. builds Shopify stores for South African DTC brands and fixes the ones that don't convert. Store builds, CRO, product feeds, tracking and the Klaviyo email that brings buyers back, from one team.
 - [AI creative studio](https://anyways.co.za/ai-creative): Ads wear out. anyways. runs an AI creative studio that makes new statics, UGC-style ads and short-form video every week, briefed from the numbers, so your Meta, TikTok and Google campaigns always have fresh angles to test.
 - [Email & SMS](https://anyways.co.za/email-marketing): anyways. sets up and runs Klaviyo email and SMS for South African brands: the automated flows that make money in the background, and campaigns for launches and sales like Black Friday.
@@ -61,12 +61,12 @@ AI creative studio New statics, UGC-style ads and short-form video every week, b
 Email & SMS Klaviyo flows and campaigns that turn first-time buyers into regulars.
 AI agents and automation AI agents set up around your business, so the busywork happens on its own.
 Packages
-Package Price What you get
-Website creation $850 once-off Custom mobile-first site, bookings/shop/enquiry form, SEO basics and tracking, live in 5 working days
-Social media marketing $400 / month Content plan, posts, captions and hooks, Meta ads run and optimised, monthly report (ad spend paid by you)
-Content, half day $250 5 edited videos and 15 edited photos
-Content, full day $500 10 edited videos and 30 edited photos
-Prices in US dollars; checkout is billed in rand (ZAR). Bigger growth work (Google Ads, Meta, SEO, Shopify, email, AI agents) gets a clear price with your plan, before anything starts.
+Package What you get
+Website creation Custom mobile-first site, bookings/shop/enquiry form, SEO basics and tracking, live in 5 working days
+Social media marketing Content plan, posts, captions and hooks, Meta ads run and optimised, monthly report (ad spend paid by you)
+Content, half day 5 edited videos and 15 edited photos
+Content, full day 10 edited videos and 30 edited photos
+Every package and every bigger piece of growth work (Google Ads, Meta, SEO, Shopify, email, AI agents) is quoted per business after a free audit, before anything starts.
 How we work: Say it. Pivot. Fix.
 Say it. A 24-hour audit. We find what's broken and tell you straight.
 Pivot. A plan ranked by impact, live within the same week.
@@ -201,14 +201,14 @@ Pivot. A plan ranked by impact, live the same week.
 Fix. New angles tested every week and a weekly report on cost per sale, lead or booking.
 Recent Meta work
 For The Collective Club we shot the club, made the ads and rebuilt Meta with purchases sent server-side from the payment. For Praia Eyewear we made six Black Friday statics in every size plus UGC reels, measured on cost per sale.
-Want us to run your social as well as the ads? See social media marketing , from $400 a month.
+Want us to run your social as well as the ads? See social media marketing .
 Questions
 Do you run Facebook and Instagram ads together?
 Yes. Facebook and Instagram are both Meta, so they run from the same campaigns. We add TikTok when it suits your audience.
 Who makes the ads?
 We do. New statics, UGC-style ads and short-form video every week from our AI creative studio, plus footage from shoot days at your business.
 What does Meta ads management cost?
-Social media marketing, which includes running your Meta ads, starts at $400 a month. Ad spend is paid by you, straight to Meta. Bigger growth work gets a clear price with your plan.
+It depends on how many campaigns, how much creative and how often we test. You get a clear quote after the free audit, before anything starts. Ad spend is paid by you, straight to Meta.
 Do you set up the Conversions API?
 Yes. Without it Meta misses a lot of your sales. We connect it server-side from your store or payment provider where possible.
 Get your free audit .
@@ -231,23 +231,23 @@ AI agents and automation AI agents set up around your business, so the busywork 
 anyways. / Services / Social media marketing
 Social media marketing that sells .
 Posting every day, nothing to show for it… anyways . We run your social and your ads, so you can run the business.
-Social media marketing from anyways. costs $400 a month. It is marketing, not just management: every post has a job, and the ones that work get ad budget behind them. We plan your content, write the posts, captions and hooks, and set up, run and optimise your Meta ads, with a monthly report on what actually moved.
+Social media marketing from anyways. is marketing, not just management: every post has a job, and the ones that work get ad budget behind them. We plan your content, write the posts, captions and hooks, and set up, run and optimise your Meta ads, with a monthly report on what actually moved.
 Get your free audit →
-What's included for $400 a month
+What's included
 A monthly content plan and calendar
 Posts, captions and hooks written for you
 Meta ads (Facebook and Instagram) set up, run and optimised
 A monthly report on what moved (ad spend is paid by you)
-Start social for $400 →
+Get a quote →
 The usual bad part
 Content for the sake of content. Posting because you should, not because it brings anyone in.
 No hooks. Good businesses with posts nobody stops scrolling for.
 Organic and ads in separate worlds. The posts that work never get budget behind them.
 How we run it
-We plan each month around what sells for you, write hooks built to stop the scroll, and put ad budget behind the posts that are already working. Need footage? Add a content shoot day from $250. Need more than social? See Meta ads and Google Ads .
+We plan each month around what sells for you, write hooks built to stop the scroll, and put ad budget behind the posts that are already working. Need footage? Add a content shoot day . Need more than social? See Meta ads and Google Ads .
 Questions
 How much does social media marketing cost?
-Ours is $400 a month. That covers the content plan, posts, captions and hooks, Meta ads management and a monthly report. Ad spend is paid by you.
+It depends on how many platforms, how much content and how much ad work you need. Every plan covers the content plan, posts, captions and hooks, Meta ads management and a monthly report. You get a clear quote after the free audit. Ad spend is paid by you.
 Which platforms do you manage?
 Instagram and Facebook as standard, with TikTok when your customers are there.
 Do I need to supply photos and videos?
@@ -272,14 +272,14 @@ AI agents and automation AI agents set up around your business, so the busywork 
 anyways. / Services / Website design
 Websites that turn visitors into customers .
 A pretty site that nobody books from… anyways . A fast site that looks the part and turns visitors into bookings, leads or sales.
-anyways. builds websites for $850 once-off. Custom design, built mobile-first, with your bookings, shop or enquiry form connected, SEO basics and tracking set up, live in 5 working days.
+anyways. builds websites for owner-led brands. Custom design, built mobile-first, with your bookings, shop or enquiry form connected, SEO basics and tracking set up, live in 5 working days.
 Get your free audit →
-What's included for $850
+What's included
 Custom design, built mobile-first
 Bookings, shop or enquiry form connected
 SEO basics and tracking set up (Meta Pixel, GA4)
 Live in 5 working days
-Start your site for $850 →
+Get a quote →
 The usual bad part
 Slow on phones, which is where most of your visitors are.
 No clear next step. People land, look around and leave without booking or buying.
@@ -291,7 +291,7 @@ Recent website work
 The Collective Club , a new Pilates club in Cape Town, had a Bali brand and no Cape Town site. We built a new WordPress site with Glofox bookings, live in under a week, that the team edits themselves.
 Questions
 How much does a website cost?
-Our website creation package is $850 once-off, including custom design, a connected booking, shop or enquiry form, SEO basics and tracking.
+It depends on how many pages, what it needs to connect to and whether it sells online. Every site includes custom design, a connected booking, shop or enquiry form, SEO basics and tracking. You get a clear quote after the free audit, before anything starts.
 How long does it take to build a website?
 5 working days from when we have your content and logins.
 Can I edit the website myself?
@@ -318,13 +318,13 @@ AI agents and automation AI agents set up around your business, so the busywork 
 anyways. / Services / Content production
 Content shoot days for ads and social .
 Great business, nothing to post… anyways . A shoot day at your business, planned around hooks that stop the scroll.
-anyways. films and photographs your business for ads and social. A half day is $250 for 5 edited videos and 15 edited photos. A full day is $500 for 10 edited videos and 30 edited photos. Shot list and hooks are planned with you before the shoot.
+anyways. films and photographs your business for ads and social. A half day gives you 5 edited videos and 15 edited photos. A full day gives you 10 edited videos and 30 edited photos. Shot list and hooks are planned with you before the shoot.
 Get your free audit →
 Pick a shoot
-Shoot Price You get
-Half day $250 5 edited videos and 15 edited photos
-Full day $500 10 edited videos and 30 edited photos
-Book a half day → Book a full day →
+Shoot You get
+Half day 5 edited videos and 15 edited photos
+Full day 10 edited videos and 30 edited photos
+Get a quote →
 Planned around hooks, not just nice shots
 Before the shoot we plan the shot list and the hooks with you, so every clip has a job: stop the scroll, show the product, make the offer. Footage is edited and graded for Reels, TikTok, Stories and ads.
 Recent shoots
@@ -332,7 +332,7 @@ For The Collective Club we shot video and photo in the club, retouched and grade
 Need more volume between shoots? Our AI creative studio makes new statics and UGC-style ads every week.
 Questions
 How much does a content shoot cost?
-A half day is $250 for 5 edited videos and 15 edited photos. A full day is $500 for 10 edited videos and 30 edited photos.
+It depends on the day length, the location and how much editing you need. A half day gives you 5 edited videos and 15 edited photos; a full day gives you 10 edited videos and 30 edited photos. You get a clear quote before you book.
 Do you plan the content?
 Yes. We plan the shot list and hooks with you before the shoot.
 Can the content be used for ads?

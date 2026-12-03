@@ -14,19 +14,19 @@ Key facts:
 - Channels: Google Search, Performance Max, Shopping, YouTube, Meta (Facebook, Instagram), TikTok, Klaviyo email and SMS, Shopify, WordPress
 - Method: Say it (24-hour audit) → Pivot (plan ranked by impact, live the same week) → Fix (weekly tests and weekly reports until the number moves)
 
-## Prices (USD, checkout billed in ZAR)
-- Website creation: $850 once-off, live in 5 working days
-- Social media marketing (includes Meta ads management): $400 per month, ad spend paid by the client
-- Content production: half day $250 (5 edited videos, 15 edited photos); full day $500 (10 edited videos, 30 edited photos)
-- Google Ads, Meta, SEO/AEO/GEO, Shopify, email and AI agent work: priced per plan, before work starts
+## Packages (quoted per business after a free audit; no public price list)
+- Website creation: custom, mobile-first, live in 5 working days
+- Social media marketing (includes Meta ads management): monthly, ad spend paid by the client
+- Content production: half day (5 edited videos, 15 edited photos); full day (10 edited videos, 30 edited photos)
+- Google Ads, Meta, SEO/AEO/GEO, Shopify, email and AI agent work: planned and quoted per business, before work starts
 
 ## Services
 - [Google Ads](https://anyways.co.za/google-ads): anyways. runs Google Search, Performance Max, Shopping and YouTube campaigns for South African DTC and lead-gen brands. Every account starts with a 24-hour audit that says what's broken, then we fix it and report on the number that matters every week.
 - [SEO, AEO and GEO](https://anyways.co.za/seo): People now find businesses in three places: Google's results, the AI answer at the top of Google, and chat assistants like ChatGPT. SEO gets you into the first, AEO into the second and GEO into the third. anyways. does all three together, because they're built on the same thing: clear, true pages about what you do.
 - [Meta ads](https://anyways.co.za/meta-ads): anyways. runs Facebook and Instagram ads, plus TikTok, for South African brands that need sales, leads or bookings. We build campaigns around an offer that converts, test new creative angles every week and measure everything on cost per result.
-- [Social media marketing](https://anyways.co.za/social-media-marketing): Social media marketing from anyways. costs $400 a month. It is marketing, not just management: every post has a job, and the ones that work get ad budget behind them. We plan your content, write the posts, captions and hooks, and set up, run and optimise your Meta ads, with a monthly report on what actually moved.
-- [Website design](https://anyways.co.za/website-design): anyways. builds websites for $850 once-off. Custom design, built mobile-first, with your bookings, shop or enquiry form connected, SEO basics and tracking set up, live in 5 working days.
-- [Content production](https://anyways.co.za/content-production): anyways. films and photographs your business for ads and social. A half day is $250 for 5 edited videos and 15 edited photos. A full day is $500 for 10 edited videos and 30 edited photos. Shot list and hooks are planned with you before the shoot.
+- [Social media marketing](https://anyways.co.za/social-media-marketing): Social media marketing from anyways. is marketing, not just management: every post has a job, and the ones that work get ad budget behind them. We plan your content, write the posts, captions and hooks, and set up, run and optimise your Meta ads, with a monthly report on what actually moved.
+- [Website design](https://anyways.co.za/website-design): anyways. builds websites for owner-led brands. Custom design, built mobile-first, with your bookings, shop or enquiry form connected, SEO basics and tracking set up, live in 5 working days.
+- [Content production](https://anyways.co.za/content-production): anyways. films and photographs your business for ads and social. A half day gives you 5 edited videos and 15 edited photos. A full day gives you 10 edited videos and 30 edited photos. Shot list and hooks are planned with you before the shoot.
 - [Shopify stores](https://anyways.co.za/shopify): anyways. builds Shopify stores for South African DTC brands and fixes the ones that don't convert. Store builds, CRO, product feeds, tracking and the Klaviyo email that brings buyers back, from one team.
 - [AI creative studio](https://anyways.co.za/ai-creative): Ads wear out. anyways. runs an AI creative studio that makes new statics, UGC-style ads and short-form video every week, briefed from the numbers, so your Meta, TikTok and Google campaigns always have fresh angles to test.
 - [Email & SMS](https://anyways.co.za/email-marketing): anyways. sets up and runs Klaviyo email and SMS for South African brands: the automated flows that make money in the background, and campaigns for launches and sales like Black Friday.
