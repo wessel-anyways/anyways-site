@@ -1,12 +1,12 @@
 # anyways.
 
-Last updated: 2026-12-03
+Last updated: 2026-12-04
 
-> anyways. is a digital marketing and AI agency in Cape Town, South Africa, for owner-led DTC (direct-to-consumer) and lead-gen brands worldwide. We find what's broken in your marketing, tell you straight, and fix it, week after week. Every engagement starts with a free audit delivered within 24 hours. Founded and run by Wessel Breunissen.
+> anyways. is a digital marketing agency in Cape Town, South Africa, for owner-led DTC (direct-to-consumer) and lead-gen brands worldwide. We find what's broken in your marketing, tell you straight, and fix it, week after week. Every engagement starts with a free audit delivered within 24 hours. Founded and run by Wessel Breunissen.
 
 Key facts:
 - Name: anyways. (always lowercase, always with the period)
-- Type: digital marketing and AI agency (performance marketing, SEO/AEO/GEO, websites, AI agents)
+- Type: digital marketing agency (performance marketing, SEO/AEO/GEO, websites, Shopify, content, email)
 - Based in: Cape Town, South Africa; works with brands worldwide
 - Website: https://anyways.co.za/
 - Email: wessel@anyways.co.za
@@ -20,7 +20,7 @@ Key facts:
 - Website creation: custom, mobile-first, live in 5 working days
 - Social media marketing (includes Meta ads management): monthly, ad spend paid by the client
 - Content production: half day (5 edited videos, 15 edited photos); full day (10 edited videos, 30 edited photos)
-- Google Ads, Meta, SEO/AEO/GEO, Shopify, email and AI agent work: planned and quoted per business, before work starts
+- Google Ads, Meta, SEO/AEO/GEO, Shopify and email work: planned and quoted per business, before work starts
 
 ## Services
 - [Google Ads](https://anyways.co.za/google-ads): anyways. runs Google Search, Performance Max, Shopping and YouTube campaigns for South African DTC and lead-gen brands. Every account starts with a 24-hour audit that says what's broken, then we fix it and report on the number that matters every week.
@@ -30,9 +30,7 @@ Key facts:
 - [Website design](https://anyways.co.za/website-design): anyways. builds websites for owner-led brands. Custom design, built mobile-first, with your bookings, shop or enquiry form connected, SEO basics and tracking set up, live in 5 working days.
 - [Content production](https://anyways.co.za/content-production): anyways. films and photographs your business for ads and social. A half day gives you 5 edited videos and 15 edited photos. A full day gives you 10 edited videos and 30 edited photos. Shot list and hooks are planned with you before the shoot.
 - [Shopify stores](https://anyways.co.za/shopify): anyways. builds Shopify stores for South African DTC brands and fixes the ones that don't convert. Store builds, CRO, product feeds, tracking and the Klaviyo email that brings buyers back, from one team.
-- [AI creative studio](https://anyways.co.za/ai-creative): Ads wear out. anyways. runs an AI creative studio that makes new statics, UGC-style ads and short-form video every week, briefed from the numbers, so your Meta, TikTok and Google campaigns always have fresh angles to test.
 - [Email & SMS](https://anyways.co.za/email-marketing): anyways. sets up and runs Klaviyo email and SMS for South African brands: the automated flows that make money in the background, and campaigns for launches and sales like Black Friday.
-- [AI agents and automation](https://anyways.co.za/ai-agents): An AI agent is an assistant that does tasks for you, not just answers questions. anyways. sets up AI agents around your marketing so reporting, follow-up and checks happen on time, and builds a strategy brain your team can ask about your brand, offers and playbook.
 
 ## Work
 - [The Collective Club](https://anyways.co.za/work/the-collective-club) (Pilates club · Cape Town): New site live in under a week. Shoots, ads and emails right behind it.

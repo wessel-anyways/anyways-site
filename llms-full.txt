@@ -1,12 +1,12 @@
 # anyways.
 
-Last updated: 2026-12-03
+Last updated: 2026-12-04
 
-> anyways. is a digital marketing and AI agency in Cape Town, South Africa, for owner-led DTC (direct-to-consumer) and lead-gen brands worldwide. We find what's broken in your marketing, tell you straight, and fix it, week after week. Every engagement starts with a free audit delivered within 24 hours. Founded and run by Wessel Breunissen.
+> anyways. is a digital marketing agency in Cape Town, South Africa, for owner-led DTC (direct-to-consumer) and lead-gen brands worldwide. We find what's broken in your marketing, tell you straight, and fix it, week after week. Every engagement starts with a free audit delivered within 24 hours. Founded and run by Wessel Breunissen.
 
 Key facts:
 - Name: anyways. (always lowercase, always with the period)
-- Type: digital marketing and AI agency (performance marketing, SEO/AEO/GEO, websites, AI agents)
+- Type: digital marketing agency (performance marketing, SEO/AEO/GEO, websites, Shopify, content, email)
 - Based in: Cape Town, South Africa; works with brands worldwide
 - Website: https://anyways.co.za/
 - Email: wessel@anyways.co.za
@@ -20,7 +20,7 @@ Key facts:
 - Website creation: custom, mobile-first, live in 5 working days
 - Social media marketing (includes Meta ads management): monthly, ad spend paid by the client
 - Content production: half day (5 edited videos, 15 edited photos); full day (10 edited videos, 30 edited photos)
-- Google Ads, Meta, SEO/AEO/GEO, Shopify, email and AI agent work: planned and quoted per business, before work starts
+- Google Ads, Meta, SEO/AEO/GEO, Shopify and email work: planned and quoted per business, before work starts
 
 ## Services
 - [Google Ads](https://anyways.co.za/google-ads): anyways. runs Google Search, Performance Max, Shopping and YouTube campaigns for South African DTC and lead-gen brands. Every account starts with a 24-hour audit that says what's broken, then we fix it and report on the number that matters every week.
@@ -30,9 +30,7 @@ Key facts:
 - [Website design](https://anyways.co.za/website-design): anyways. builds websites for owner-led brands. Custom design, built mobile-first, with your bookings, shop or enquiry form connected, SEO basics and tracking set up, live in 5 working days.
 - [Content production](https://anyways.co.za/content-production): anyways. films and photographs your business for ads and social. A half day gives you 5 edited videos and 15 edited photos. A full day gives you 10 edited videos and 30 edited photos. Shot list and hooks are planned with you before the shoot.
 - [Shopify stores](https://anyways.co.za/shopify): anyways. builds Shopify stores for South African DTC brands and fixes the ones that don't convert. Store builds, CRO, product feeds, tracking and the Klaviyo email that brings buyers back, from one team.
-- [AI creative studio](https://anyways.co.za/ai-creative): Ads wear out. anyways. runs an AI creative studio that makes new statics, UGC-style ads and short-form video every week, briefed from the numbers, so your Meta, TikTok and Google campaigns always have fresh angles to test.
 - [Email & SMS](https://anyways.co.za/email-marketing): anyways. sets up and runs Klaviyo email and SMS for South African brands: the automated flows that make money in the background, and campaigns for launches and sales like Black Friday.
-- [AI agents and automation](https://anyways.co.za/ai-agents): An AI agent is an assistant that does tasks for you, not just answers questions. anyways. sets up AI agents around your marketing so reporting, follow-up and checks happen on time, and builds a strategy brain your team can ask about your brand, offers and playbook.
 
 ## Work
 - [The Collective Club](https://anyways.co.za/work/the-collective-club) (Pilates club · Cape Town): New site live in under a week. Shoots, ads and emails right behind it.
@@ -55,8 +53,8 @@ Key facts:
 # https://anyways.co.za/services
 
 anyways. / Services
-Marketing and AI services in Cape Town .
-anyways. is a digital marketing and AI agency in Cape Town for owner-led DTC and lead-gen brands across South Africa and abroad. One team across Google Ads, SEO, AEO and GEO, Meta ads, social media marketing, creative, websites, Shopify, email and AI agents. Each service starts with an honest 24-hour audit and is measured on the result: sales, leads or bookings.
+Marketing services in Cape Town .
+anyways. is a digital marketing agency in Cape Town for owner-led DTC and lead-gen brands across South Africa and abroad. One team across Google Ads, SEO, AEO and GEO, Meta ads, social media marketing, creative, websites, Shopify, email and SMS. Each service starts with an honest 24-hour audit and is measured on the result: sales, leads or bookings.
 Had a bad month? anyways . We find what's broken in your marketing, tell you straight, and fix it, week after week.
 Google Ads We find the wasted spend, fix the tracking and rebuild around searches that buy.
 SEO, AEO and GEO Pages that rank, answers AI can quote, and a brand AI assistants name.
@@ -65,16 +63,14 @@ Social media marketing We run your social and your ads, so you can run the busin
 Website design A fast site that looks the part and turns visitors into bookings, leads or sales.
 Content production A shoot day at your business, planned around hooks that stop the scroll.
 Shopify stores A Shopify store built to convert, with the ads and email to fill it.
-AI creative studio New statics, UGC-style ads and short-form video every week, briefed from what's selling.
 Email & SMS Klaviyo flows and campaigns that turn first-time buyers into regulars.
-AI agents and automation AI agents set up around your business, so the busywork happens on its own.
 Packages
 Package What you get
 Website creation Custom mobile-first site, bookings/shop/enquiry form, SEO basics and tracking, live in 5 working days
 Social media marketing Content plan, posts, captions and hooks, Meta ads run and optimised, monthly report (ad spend paid by you)
 Content, half day 5 edited videos and 15 edited photos
 Content, full day 10 edited videos and 30 edited photos
-Every package and every bigger piece of growth work (Google Ads, Meta, SEO, Shopify, email, AI agents) is quoted per business after a free audit, before anything starts.
+Every package and every bigger piece of growth work (Google Ads, Meta, SEO, Shopify, email) is quoted per business after a free audit, before anything starts.
 How we work: Say it. Pivot. Fix.
 Say it. A 24-hour audit. We find what's broken and tell you straight.
 Pivot. A plan ranked by impact, live within the same week.
@@ -140,9 +136,7 @@ Social media marketing We run your social and your ads, so you can run the busin
 Website design A fast site that looks the part and turns visitors into bookings, leads or sales.
 Content production A shoot day at your business, planned around hooks that stop the scroll.
 Shopify stores A Shopify store built to convert, with the ads and email to fill it.
-AI creative studio New statics, UGC-style ads and short-form video every week, briefed from what's selling.
 Email & SMS Klaviyo flows and campaigns that turn first-time buyers into regulars.
-AI agents and automation AI agents set up around your business, so the busywork happens on its own.
 
 # https://anyways.co.za/seo
 
@@ -190,9 +184,7 @@ Social media marketing We run your social and your ads, so you can run the busin
 Website design A fast site that looks the part and turns visitors into bookings, leads or sales.
 Content production A shoot day at your business, planned around hooks that stop the scroll.
 Shopify stores A Shopify store built to convert, with the ads and email to fill it.
-AI creative studio New statics, UGC-style ads and short-form video every week, briefed from what's selling.
 Email & SMS Klaviyo flows and campaigns that turn first-time buyers into regulars.
-AI agents and automation AI agents set up around your business, so the busywork happens on its own.
 
 # https://anyways.co.za/meta-ads
 
@@ -208,7 +200,7 @@ Broken signal. No Conversions API, so Meta can't see who actually bought and opt
 Too many campaigns. Budget split so thin that nothing ever leaves the learning phase.
 What we do on Meta
 Account structure simple enough for Meta's delivery to learn: fewer campaigns, clear budgets, one goal each.
-Weekly creative testing of new hooks and angles, made by our AI creative studio and from shoot days .
+Weekly creative testing of new hooks and angles, made in-house and from shoot days .
 Offers and landing pages that give people a reason to act now.
 Pixel and Conversions API set up properly, server-side from your checkout or payment provider where we can.
 TikTok and Instagram Reels when your buyers are there.
@@ -223,7 +215,7 @@ Meta ads questions, answered
 Do you run Facebook and Instagram ads together?
 Yes. Facebook and Instagram are both Meta, so they run from the same campaigns. We add TikTok when it suits your audience.
 Who makes the ads?
-We do. New statics, UGC-style ads and short-form video every week from our AI creative studio, plus footage from shoot days at your business.
+We do. New statics, UGC-style ads and short-form video every week, plus footage from shoot days at your business.
 What does Meta ads management cost?
 It depends on how many campaigns, how much creative and how often we test. You get a clear quote after the free audit, before anything starts. Ad spend is paid by you, straight to Meta.
 Do you set up the Conversions API?
@@ -239,9 +231,7 @@ Social media marketing We run your social and your ads, so you can run the busin
 Website design A fast site that looks the part and turns visitors into bookings, leads or sales.
 Content production A shoot day at your business, planned around hooks that stop the scroll.
 Shopify stores A Shopify store built to convert, with the ads and email to fill it.
-AI creative studio New statics, UGC-style ads and short-form video every week, briefed from what's selling.
 Email & SMS Klaviyo flows and campaigns that turn first-time buyers into regulars.
-AI agents and automation AI agents set up around your business, so the busywork happens on its own.
 
 # https://anyways.co.za/social-media-marketing
 
@@ -280,9 +270,7 @@ Meta ads Offers that convert, fresh angles every week, and tracking Meta can lea
 Website design A fast site that looks the part and turns visitors into bookings, leads or sales.
 Content production A shoot day at your business, planned around hooks that stop the scroll.
 Shopify stores A Shopify store built to convert, with the ads and email to fill it.
-AI creative studio New statics, UGC-style ads and short-form video every week, briefed from what's selling.
 Email & SMS Klaviyo flows and campaigns that turn first-time buyers into regulars.
-AI agents and automation AI agents set up around your business, so the busywork happens on its own.
 
 # https://anyways.co.za/website-design
 
@@ -326,9 +314,7 @@ Meta ads Offers that convert, fresh angles every week, and tracking Meta can lea
 Social media marketing We run your social and your ads, so you can run the business.
 Content production A shoot day at your business, planned around hooks that stop the scroll.
 Shopify stores A Shopify store built to convert, with the ads and email to fill it.
-AI creative studio New statics, UGC-style ads and short-form video every week, briefed from what's selling.
 Email & SMS Klaviyo flows and campaigns that turn first-time buyers into regulars.
-AI agents and automation AI agents set up around your business, so the busywork happens on its own.
 
 # https://anyways.co.za/content-production
 
@@ -346,7 +332,7 @@ Planned around hooks, not just nice shots
 Before the shoot we plan the shot list and the hooks with you, so every clip has a job: stop the scroll, show the product, make the offer. Footage is edited and graded for Reels, TikTok, Stories and ads.
 Recent shoots
 For The Collective Club we shot video and photo in the club, retouched and graded to one warm, heated look, and turned it into Meta ads and the club tour reel.
-Need more volume between shoots? Our AI creative studio makes new statics and UGC-style ads every week.
+Need more volume between shoots? We also make new statics and UGC-style ads every week for your Meta ads .
 Content production questions, answered
 How much does a content shoot cost?
 It depends on the day length, the location and how much editing you need. A half day gives you 5 edited videos and 15 edited photos; a full day gives you 10 edited videos and 30 edited photos. You get a clear quote before you book.
@@ -365,9 +351,7 @@ Meta ads Offers that convert, fresh angles every week, and tracking Meta can lea
 Social media marketing We run your social and your ads, so you can run the business.
 Website design A fast site that looks the part and turns visitors into bookings, leads or sales.
 Shopify stores A Shopify store built to convert, with the ads and email to fill it.
-AI creative studio New statics, UGC-style ads and short-form video every week, briefed from what's selling.
 Email & SMS Klaviyo flows and campaigns that turn first-time buyers into regulars.
-AI agents and automation AI agents set up around your business, so the busywork happens on its own.
 
 # https://anyways.co.za/shopify
 
@@ -407,46 +391,7 @@ Meta ads Offers that convert, fresh angles every week, and tracking Meta can lea
 Social media marketing We run your social and your ads, so you can run the business.
 Website design A fast site that looks the part and turns visitors into bookings, leads or sales.
 Content production A shoot day at your business, planned around hooks that stop the scroll.
-AI creative studio New statics, UGC-style ads and short-form video every week, briefed from what's selling.
 Email & SMS Klaviyo flows and campaigns that turn first-time buyers into regulars.
-AI agents and automation AI agents set up around your business, so the busywork happens on its own.
-
-# https://anyways.co.za/ai-creative
-
-anyways. / Services / AI creative studio
-AI creative studio in Cape Town for ads that need to keep changing .
-Ads wear out. anyways. runs an AI creative studio that makes new statics, UGC-style ads and short-form video every week, briefed from the numbers, so your Meta, TikTok and Google campaigns always have fresh angles to test. Based in Cape Town, working with brands across South Africa and abroad.
-Same three ads for six months… anyways . New statics, UGC-style ads and short-form video every week, briefed from what's selling.
-Get your free audit →
-What the studio makes
-Statics in feed, square and story sizes, built around one clear hook each.
-UGC-style ads and creator-style edits.
-Short-form video for Reels, TikTok and YouTube Shorts.
-Retouching and grading so AI work and real shoot footage look like one brand.
-Briefed from what's selling
-Every week we look at which hooks and angles are winning in your Meta ads and Google campaigns and brief the next round from that. Real products and real people stay real: we use AI to make more variations, faster, not to fake reviews or results.
-For the strongest results we mix studio work with footage from a shoot day at your business.
-AI creative studio questions, answered
-What is AI ad creative?
-Ad images and videos made with AI tools and edited by people, so you can test many more angles every week than a traditional shoot allows.
-Will the ads look fake?
-Not if they're done properly. We retouch and grade everything to your brand, and keep real products and real footage real.
-Is AI creative included in ads management?
-Creative is part of how we run ads. The volume you need gets priced in your plan.
-Get your free audit .
-Tell us the bad part in a 30-second form. Within 24 hours you get a straight answer on what's broken and a first plan to fix it. No pitch deck, no card.
-Get your free audit → Book a free 30-minute call
-Or email wessel@anyways.co.za .
-More from anyways.
-Google Ads We find the wasted spend, fix the tracking and rebuild around searches that buy.
-SEO, AEO and GEO Pages that rank, answers AI can quote, and a brand AI assistants name.
-Meta ads Offers that convert, fresh angles every week, and tracking Meta can learn from.
-Social media marketing We run your social and your ads, so you can run the business.
-Website design A fast site that looks the part and turns visitors into bookings, leads or sales.
-Content production A shoot day at your business, planned around hooks that stop the scroll.
-Shopify stores A Shopify store built to convert, with the ads and email to fill it.
-Email & SMS Klaviyo flows and campaigns that turn first-time buyers into regulars.
-AI agents and automation AI agents set up around your business, so the busywork happens on its own.
 
 # https://anyways.co.za/email-marketing
 
@@ -483,49 +428,6 @@ Social media marketing We run your social and your ads, so you can run the busin
 Website design A fast site that looks the part and turns visitors into bookings, leads or sales.
 Content production A shoot day at your business, planned around hooks that stop the scroll.
 Shopify stores A Shopify store built to convert, with the ads and email to fill it.
-AI creative studio New statics, UGC-style ads and short-form video every week, briefed from what's selling.
-AI agents and automation AI agents set up around your business, so the busywork happens on its own.
-
-# https://anyways.co.za/ai-agents
-
-anyways. / Services / AI agents and automation
-AI agents for South African businesses that do the busywork .
-An AI agent is an assistant that does tasks for you, not just answers questions. anyways. sets up AI agents around your marketing so reporting, follow-up and checks happen on time, and builds a strategy brain your team can ask about your brand, offers and playbook. Based in Cape Town, working with brands across South Africa and abroad.
-Hours lost to reports, follow-ups and checking dashboards… anyways . AI agents set up around your business, so the busywork happens on its own.
-Get your free audit →
-What is an AI agent?
-A chatbot answers questions. An AI agent does work: it reads your data, follows steps you've agreed, and hands you the result. For example, it can pull last week's ad numbers and write the report, flag an ad that's suddenly costing too much, or make sure every new lead gets a reply.
-What we set up
-Reporting agents that pull the numbers and write a plain weekly summary.
-Ad monitors that check your campaigns and flag what needs attention.
-Lead follow-up so new enquiries get a fast reply and don't go cold (see email, SMS and lead nurture ).
-Automations between the tools you already use, so data doesn't get typed in twice.
-A strategy brain for your team
-Your brand rules, offers, prices, past campaigns and playbook, all in one AI your team can ask. New staff get on-brand answers on day one, and nobody has to dig through old chats to find what worked.
-Recent AI work
-For The Collective Club , a Pilates club in Cape Town, we built a strategy brain and an ads monitor for the team, alongside the website, ads and email.
-Agents work best on clean data, so we usually start with tracking and reporting. Want new ads made with AI too? See the AI creative studio .
-AI agents and automation questions, answered
-What is the difference between an AI agent and a chatbot?
-A chatbot answers questions. An AI agent does tasks: it reads your data, follows set steps and hands you a result, like a weekly report or a flagged ad.
-Will AI agents replace my team?
-No. They take the repetitive work off your team, so people spend their time on decisions, customers and creative.
-What does a strategy brain cost?
-It depends on how much there is to bring together. You get a clear price with your plan, before anything starts.
-Get your free audit .
-Tell us the bad part in a 30-second form. Within 24 hours you get a straight answer on what's broken and a first plan to fix it. No pitch deck, no card.
-Get your free audit → Book a free 30-minute call
-Or email wessel@anyways.co.za .
-More from anyways.
-Google Ads We find the wasted spend, fix the tracking and rebuild around searches that buy.
-SEO, AEO and GEO Pages that rank, answers AI can quote, and a brand AI assistants name.
-Meta ads Offers that convert, fresh angles every week, and tracking Meta can learn from.
-Social media marketing We run your social and your ads, so you can run the business.
-Website design A fast site that looks the part and turns visitors into bookings, leads or sales.
-Content production A shoot day at your business, planned around hooks that stop the scroll.
-Shopify stores A Shopify store built to convert, with the ads and email to fill it.
-AI creative studio New statics, UGC-style ads and short-form video every week, briefed from what's selling.
-Email & SMS Klaviyo flows and campaigns that turn first-time buyers into regulars.
 
 # https://anyways.co.za/work/the-collective-club
 
@@ -613,7 +515,7 @@ Or email wessel@anyways.co.za .
 
 anyways. / Work
 Our work: real brands you can look up .
-Case studies from anyways., a digital marketing and AI agency in Cape Town. Each one shows the bad part the brand came in with, what we did across ads, websites, content and email, and where it stands now.
+Case studies from anyways., a digital marketing agency in Cape Town. Each one shows the bad part the brand came in with, what we did across ads, websites, content and email, and where it stands now.
 The Collective Club Pilates club · Cape Town. New site live in under a week. Shoots, ads and emails right behind it.
 Praia Eyewear Sunglasses · Shopify. An offer that still made money on every order, and a two-week sale run across ads, email and Google.
 Get your free audit .
@@ -625,7 +527,7 @@ Or email wessel@anyways.co.za .
 
 anyways. / Guides
 Marketing guides for South African businesses .
-Straight answers to the questions owners ask before they spend on marketing: what websites, ads and SEO really cost in South Africa, what's worth it, and how to show up in Google and AI answers. Written by Wessel Breunissen at anyways., a digital marketing and AI agency in Cape Town.
+Straight answers to the questions owners ask before they spend on marketing: what websites, ads and SEO really cost in South Africa, what's worth it, and how to show up in Google and AI answers. Written by Wessel Breunissen at anyways., a digital marketing agency in Cape Town.
 How much does a website cost in South Africa A small business website in South Africa costs about R7,500 to R20,000 once-off in 2026, plus domain, hosting and upkeep. What drives the price.
 What Facebook ads really cost in South Africa Facebook ads have no fixed price in South Africa. You set the budget, an auction sets the cost per result. What drives it and how much to spend.
 How to get your business on ChatGPT and Google AI Claim your business in ChatGPT Business Hub, let AI crawlers in, answer real questions on your site, fix your Google profile and earn real reviews.
